@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Current Opportunities | Finch Talent Solutions — FM & Building Services Jobs</title>
+  <meta name="description" content="Browse live facilities management, building services, fire & security and engineering jobs placed by Finch Talent Solutions. Permanent and contract roles, UK &amp; worldwide." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://finchtalent.com/careers.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Finch Talent Solutions" />
+  <meta property="og:title" content="Live Jobs | Finch Talent Solutions — FM & Building Services Recruitment" />
+  <meta property="og:description" content="Browse current FM, building services, fire & security and engineering vacancies. Permanent and contract roles placed by a specialist recruiter." />
+  <meta property="og:url" content="https://finchtalent.com/careers.html" />
+  <meta property="og:image" content="https://finchtalent.com/images/hero-bg.jpg" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Live Jobs | Finch Talent Solutions" />
+  <meta name="twitter:description" content="Browse current FM, building services, fire & security and engineering vacancies." />
+  <meta name="twitter:image" content="https://finchtalent.com/images/hero-bg.jpg" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+  <!-- Job listings — managed via admin.html -->
+  <script src="jobs.js"></script>
+
+  <style>
+    :root{
+      --bg:#080808;--bg2:#0e0e0e;--bg3:#161616;--card:#111;
+      --red:#ff5845;--red2:#e04030;--rdim:rgba(255,88,69,.09);
+      --w:#fff;--muted:rgba(255,255,255,.5);--dim:rgba(255,255,255,.25);
+      --border:rgba(255,255,255,.07);--border2:rgba(255,255,255,.13);
+      --nav-h:76px;
+    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--w);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;cursor:none}
+    a{text-decoration:none;color:inherit}
+    ul{list-style:none}
+    img{display:block;max-width:100%}
+    button{font-family:inherit;cursor:pointer;border:none}
+
+    /* Progress */
+    #pb{position:fixed;top:0;left:0;height:2px;background:var(--red);width:0;z-index:400;transition:width .08s linear}
+
+    /* Cursor */
+    #cd,#cr{position:fixed;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);opacity:0}
+    #cd{width:5px;height:5px;background:var(--red);transition:opacity .3s}
+    #cr{width:36px;height:36px;border:1px solid rgba(255,88,69,.4);transition:opacity .3s,width .4s cubic-bezier(.16,1,.3,1),height .4s cubic-bezier(.16,1,.3,1)}
+    body.con #cd,body.con #cr{opacity:1}
+    body.cex #cr{width:52px;height:52px;border-color:rgba(255,88,69,.65)}
+
+    /* Nav */
+    nav{position:fixed;top:0;left:0;right:0;z-index:200;height:var(--nav-h);transition:background .35s,box-shadow .35s,transform .3s}
+    nav.scrolled{background:rgba(8,8,8,.96);backdrop-filter:blur(20px);box-shadow:0 1px 0 var(--border)}
+    nav.up{transform:translateY(-100%)}
+    .ni{display:flex;align-items:center;justify-content:space-between;height:100%;max-width:1320px;margin:0 auto;padding:0 40px}
+    .logo img{height:38px;width:auto}
+    .nl{display:flex;align-items:center;gap:36px}
+    .nl a{font-size:13px;font-weight:500;color:rgba(255,255,255,.55);letter-spacing:.015em;transition:color .2s}
+    .nl a:hover{color:var(--w)}
+    .nact{color:var(--w)!important}
+    .ncta{background:var(--red)!important;color:#fff!important;padding:9px 22px;border-radius:2px;font-weight:700!important;font-size:12px!important;letter-spacing:.04em;transition:background .2s,transform .2s!important}
+    .ncta:hover{background:var(--red2)!important;transform:translateY(-1px)}
+    .ndd{position:relative}
+    .ndd::after{content:'';position:absolute;bottom:-16px;left:0;right:0;height:16px}
+    .ndd>a{display:flex;align-items:center;gap:5px;cursor:pointer}
+    .ndd>a::after{content:'';width:5px;height:5px;flex-shrink:0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-1px);transition:transform .2s}
+    .ndd:hover>a::after{transform:rotate(-135deg) translateY(1px)}
+    .ddm{position:absolute;top:calc(100% + 16px);left:50%;transform:translateX(-50%) translateY(-6px);background:rgba(10,10,10,.98);backdrop-filter:blur(24px);border:1px solid var(--border2);border-radius:4px;padding:6px;min-width:220px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;box-shadow:0 16px 48px rgba(0,0,0,.7);z-index:300}
+    .ndd:hover .ddm{opacity:1;pointer-events:all;transform:translateX(-50%) translateY(0)}
+    .ddl{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.25);padding:8px 12px 4px;display:block}
+    .ddm a{display:block;padding:9px 12px;font-size:13px!important;font-weight:500;color:rgba(255,255,255,.6)!important;border-radius:2px;transition:color .15s,background .15s}
+    .ddm a:hover{color:var(--w)!important;background:rgba(255,255,255,.05)}
+    .ham{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+    .ham span{display:block;width:22px;height:2px;background:var(--w);transition:all .3s;border-radius:1px}
+    .ham.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    .ham.open span:nth-child(2){opacity:0}
+    .ham.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+    .mmenu{display:none;position:fixed;top:var(--nav-h);left:0;right:0;background:#0b0b0b;border-bottom:1px solid var(--border);padding:12px 24px 24px;flex-direction:column;z-index:190}
+    .mmenu.open{display:flex}
+    .mmenu a{font-size:15px;font-weight:500;color:rgba(255,255,255,.65);padding:14px 0;border-bottom:1px solid var(--border);transition:color .2s}
+    .mmenu a:last-child{border:none}
+    .mmenu a:hover{color:var(--w)}
+    .mmenu .ncta{margin-top:12px;text-align:center;padding:14px!important}
+
+    /* Layout */
+    .wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+    section{padding:72px 0}
+
+    /* Tag */
+    .tag{display:inline-flex;align-items:center;gap:10px;font-size:10px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+    .tag::before{content:'';width:18px;height:1px;background:var(--red);flex-shrink:0}
+
+    /* Section headings */
+    .sec-h{font-size:clamp(38px,4.8vw,68px);font-weight:900;letter-spacing:-.04em;line-height:1.02;margin-bottom:4px}
+    .sec-sub{font-size:16px;color:var(--muted);max-width:520px;line-height:1.75}
+
+    /* Reveal */
+    .rev{opacity:0;transform:translateY(36px);transition:opacity .9s ease,transform .9s cubic-bezier(.16,1,.3,1)}
+    .rev.in{opacity:1;transform:none}
+    .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+    /* Buttons */
+    .btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:2px;font-size:13px;font-weight:700;letter-spacing:.04em;transition:transform .25s,box-shadow .25s;overflow:hidden}
+    .btn svg{flex-shrink:0;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+    .btn:hover svg{transform:translateX(5px)}
+    .btn-r{background:var(--red);color:#fff}
+    .btn-r::before{content:'';position:absolute;inset:0;background:var(--red2);transform:translateX(-101%);transition:transform .32s cubic-bezier(.16,1,.3,1)}
+    .btn-r:hover::before{transform:translateX(0)}
+    .btn-r:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(255,88,69,.32)}
+    .btn-r>*{position:relative;z-index:1}
+    .btn-o{background:transparent;color:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.18)}
+    .btn-o:hover{color:#fff;border-color:rgba(255,255,255,.45);transform:translateY(-1px)}
+
+    /* ══ HERO ══ */
+    #hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding-top:calc(var(--nav-h) + 56px);overflow:hidden}
+    .hbg{position:absolute;inset:0;background:url('images/background-2.jpg') center/cover no-repeat;will-change:transform;transform-origin:center top}
+    .hbg::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,rgba(8,8,8,.97) 38%,rgba(8,8,8,.78) 100%),linear-gradient(to top,rgba(8,8,8,.9) 0%,transparent 35%)}
+    .hgrid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:100px 100px;mask-image:radial-gradient(ellipse 70% 80% at 15% 50%,black 0%,transparent 100%)}
+    .hacc{position:absolute;top:0;left:0;bottom:0;width:3px;z-index:2;background:linear-gradient(to bottom,transparent,var(--red) 18%,var(--red) 82%,transparent)}
+    .hinner{position:relative;z-index:3;width:100%;max-width:1320px;margin:0 auto;padding:0 40px}
+    .hkicker{display:inline-flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--red);margin-bottom:48px}
+    .hkicker-line{width:32px;height:1px;background:var(--red)}
+    .hh1{font-size:clamp(60px,8.8vw,136px);font-weight:900;line-height:.93;letter-spacing:-.045em;margin-bottom:40px;max-width:820px}
+    .hh1 .hl{overflow:hidden;display:block;padding-bottom:.2em}
+    .hh1 em{color:var(--red);font-style:italic}
+    .hh1 .soft{color:rgba(255,255,255,.32);letter-spacing:.06em;font-variant-ligatures:common-ligatures;font-feature-settings:"liga" 1,"calt" 1}
+    .hdesc{font-size:17px;color:var(--muted);max-width:480px;line-height:1.8;margin-bottom:44px}
+    .hbtns{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+    .hfoot{position:relative;z-index:3;border-top:1px solid var(--border);display:flex;align-items:stretch}
+    .hstat{flex:1;padding:32px 40px;border-right:1px solid var(--border);display:flex;flex-direction:column;justify-content:center}
+    .hstat:last-child{border:none}
+    .hstat-v{font-size:clamp(30px,3.8vw,52px);font-weight:900;letter-spacing:-.045em;line-height:1;color:var(--w)}
+    .hstat-l{font-size:12px;color:rgba(255,255,255,.3);margin-top:6px}
+
+    /* ══ MARQUEE ══ */
+    .mwrap{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--bg2);padding:15px 0}
+    .mtrack{display:flex;width:max-content;will-change:transform}
+    .mitem{display:flex;align-items:center;gap:52px;padding-right:52px;font-size:11px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.18);white-space:nowrap}
+    .mdot{width:4px;height:4px;border-radius:50%;background:var(--red);opacity:.45;flex-shrink:0}
+    @keyframes mscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* ══ LIVE JOBS ══ */
+    #jobs{background:var(--bg)}
+    .jobs-header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px;flex-wrap:wrap}
+    .jobs-header-left{flex:1}
+    .live-badge{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:16px}
+    .live-dot{width:6px;height:6px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade80;animation:livePulse 2s ease-in-out infinite;flex-shrink:0}
+    @keyframes livePulse{0%,100%{opacity:1}50%{opacity:.35}}
+    .job-count-text{font-size:13px;color:var(--muted);margin-bottom:28px}
+    #job-count{color:var(--red);font-weight:700}
+
+    /* Filter tabs */
+    .filter-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+    .filter-tab{padding:8px 20px;border:1px solid var(--border2);border-radius:100px;font-size:12px;font-weight:600;color:rgba(255,255,255,.4);background:transparent;transition:all .25s;letter-spacing:.04em}
+    .filter-tab:hover{border-color:rgba(255,88,69,.5);color:rgba(255,255,255,.8)}
+    .filter-tab.active{background:var(--red);border-color:var(--red);color:#fff}
+
+    /* Job card grid */
+    .jobs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+
+    /* Job card */
+    .job-card{
+      background:var(--card);padding:36px 32px;
+      position:relative;overflow:hidden;
+      transition:background .3s,box-shadow .3s;
+      cursor:pointer;
+    }
+    .job-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--red);transform:scaleY(0);transform-origin:bottom;transition:transform .4s cubic-bezier(.16,1,.3,1)}
+    .job-card:hover::before{transform:scaleY(1)}
+    .job-card:hover{background:var(--bg3);box-shadow:0 24px 64px rgba(0,0,0,.35),0 0 0 1px rgba(255,88,69,.08)}
+    .job-sector{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+    .job-title{font-size:20px;font-weight:800;line-height:1.2;margin-bottom:14px;letter-spacing:-.01em}
+    .job-meta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+    .job-meta-item{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+    .job-meta-item svg{color:var(--red);opacity:.7;flex-shrink:0}
+    .job-snippet{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:28px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+    .job-footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--border);padding-top:20px}
+    .job-type{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.28)}
+    .job-apply{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--red);transition:gap .2s}
+    .job-apply:hover{gap:12px}
+    .job-reqs{list-style:none;margin-bottom:20px;display:flex;flex-direction:column;gap:5px}
+    .job-reqs li{font-size:12px;color:rgba(255,255,255,.4);padding-left:14px;position:relative}
+    .job-reqs li::before{content:'—';position:absolute;left:0;color:var(--red);font-weight:700}
+    .job-reqs-html{font-size:12px;color:rgba(255,255,255,.4);margin-bottom:20px;line-height:1.6}
+    .job-reqs-html ul,.job-reqs-html ol{padding-left:18px}
+    .job-reqs-html li{margin-bottom:3px}
+    .job-reqs-html b,.job-reqs-html strong{color:rgba(255,255,255,.7);font-weight:700}
+
+    /* Skeleton */
+    .skeleton-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+    .skeleton-card{background:var(--card);padding:36px 32px}
+    .skel{background:linear-gradient(90deg,var(--border) 0%,var(--border2) 50%,var(--border) 100%);background-size:200% 100%;animation:skelShim 1.6s ease-in-out infinite;border-radius:2px}
+    @keyframes skelShim{0%{background-position:200% 0}100%{background-position:-200% 0}}
+    .skel-label{height:10px;width:30%;margin-bottom:16px}
+    .skel-title{height:20px;width:80%;margin-bottom:8px}
+    .skel-title-2{height:20px;width:55%;margin-bottom:20px}
+    .skel-meta{height:12px;width:50%;margin-bottom:24px}
+    .skel-line{height:12px;width:100%;margin-bottom:8px}
+    .skel-line-short{height:12px;width:70%;margin-bottom:24px}
+    .skel-btn{height:14px;width:30%}
+
+    /* Empty state */
+    .empty-state{grid-column:1/-1;text-align:center;padding:80px 40px}
+    .empty-icon{font-size:48px;margin-bottom:24px;opacity:.35}
+    .empty-title{font-size:24px;font-weight:800;margin-bottom:12px}
+    .empty-desc{font-size:15px;color:var(--muted);max-width:400px;margin:0 auto 32px;line-height:1.7}
+
+    /* ══ WHY FINCH ══ */
+    #why{background:var(--bg2)}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:16px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+    .wc{background:var(--card);padding:48px 36px;position:relative;overflow:hidden;transition:background .35s}
+    .wc:hover{background:#141414}
+    .wc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+    .wc:hover::after{transform:scaleX(1)}
+    .wc-n{font-size:10px;font-weight:700;letter-spacing:.26em;color:rgba(255,88,69,.35);margin-bottom:20px}
+    .wc-t{font-size:clamp(18px,1.8vw,22px);font-weight:800;letter-spacing:-.025em;margin-bottom:12px;line-height:1.2}
+    .wc-d{font-size:14px;color:var(--muted);line-height:1.72}
+
+    /* ══ REGISTER ══ */
+    #register{background:var(--bg)}
+    .reg-box{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start;border:1px solid var(--border);border-radius:4px;background:var(--bg2);padding:80px 72px;position:relative;overflow:hidden}
+    .reg-box::before{content:'';position:absolute;top:-120px;right:-120px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(255,88,69,.08) 0%,transparent 70%);pointer-events:none}
+    .reg-h2{font-size:clamp(28px,3.2vw,44px);font-weight:900;letter-spacing:-.04em;line-height:1.06;margin-bottom:18px}
+    .reg-desc{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:36px}
+    .reg-stats{display:flex;gap:36px;flex-wrap:wrap}
+    .reg-stat-v{font-size:clamp(28px,3vw,42px);font-weight:900;letter-spacing:-.045em;line-height:1;color:var(--w)}
+    .reg-stat-l{font-size:12px;color:rgba(255,255,255,.28);margin-top:6px}
+    .reg-promise{margin-top:40px;padding:20px 24px;border:1px solid var(--border);border-radius:3px;background:var(--rdim)}
+    .reg-promise-t{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+    .reg-promise-d{font-size:13px;color:rgba(255,255,255,.5);line-height:1.65}
+
+    /* Form */
+    .register-form{display:flex;flex-direction:column;gap:14px}
+    .reg-input{background:rgba(255,255,255,.04);border:1px solid var(--border2);border-radius:2px;padding:13px 16px;color:var(--w);font-family:inherit;font-size:14px;transition:border-color .2s,background .2s;outline:none;width:100%}
+    .reg-input:focus{border-color:rgba(255,88,69,.5);background:rgba(255,255,255,.06)}
+    .reg-input::placeholder{color:rgba(255,255,255,.2)}
+    .reg-input option{background:#1a1a1a}
+    select.reg-input{appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7' viewBox='0 0 10 7'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23666' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+    .reg-submit{background:var(--red);color:#fff;padding:14px 28px;border-radius:2px;font-weight:700;font-size:13px;letter-spacing:.04em;transition:background .2s,transform .2s,box-shadow .2s;display:flex;align-items:center;justify-content:center;gap:10px;width:100%}
+    .reg-submit:hover:not(:disabled){background:var(--red2);transform:translateY(-2px);box-shadow:0 12px 32px rgba(255,88,69,.3)}
+    .reg-submit:disabled{opacity:.6;cursor:not-allowed;transform:none!important;box-shadow:none!important}
+    .reg-note{font-size:11px;color:rgba(255,255,255,.22);text-align:center;line-height:1.5}
+
+    /* CV upload */
+    .cv-drop-zone{border:1.5px dashed var(--border2);border-radius:3px;padding:24px 20px;text-align:center;cursor:pointer;transition:border-color .25s,background .25s;position:relative}
+    .cv-drop-zone:hover,.cv-drop-zone.dragover{border-color:var(--red);background:var(--rdim)}
+    .cv-drop-zone.has-file{border-color:rgba(74,222,128,.4);background:rgba(74,222,128,.04)}
+    .cv-drop-zone input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+    .cv-drop-icon{color:rgba(255,255,255,.22);margin-bottom:10px;transition:color .25s}
+    .cv-drop-zone:hover .cv-drop-icon,.cv-drop-zone.dragover .cv-drop-icon{color:var(--red)}
+    .cv-drop-zone.has-file .cv-drop-icon{color:#4ade80}
+    .cv-drop-title{font-size:13px;font-weight:600;color:rgba(255,255,255,.55);margin-bottom:4px}
+    .cv-drop-sub{font-size:11px;color:rgba(255,255,255,.24)}
+    .cv-file-info{display:none;align-items:center;justify-content:center;gap:10px;font-size:13px;font-weight:600;color:#4ade80}
+    .cv-file-name{max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .cv-file-size{font-size:11px;color:rgba(74,222,128,.55);font-weight:400}
+    .cv-clear-btn{background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;font-size:16px;line-height:1;padding:0 2px;transition:color .2s}
+    .cv-clear-btn:hover{color:#ff6b6b}
+
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .spinner{width:14px;height:14px;border:2px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:spin .6s linear infinite;flex-shrink:0}
+
+    .form-success{display:none;text-align:center;padding:40px 20px}
+    .form-success-icon{font-size:42px;margin-bottom:16px}
+    .form-success-title{font-size:20px;font-weight:800;margin-bottom:8px}
+    .form-success-sub{font-size:14px;color:var(--muted);line-height:1.65}
+    .form-error-msg{display:none;padding:12px 16px;background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.25);border-radius:3px;font-size:13px;color:#fca5a5;line-height:1.5}
+
+    /* ══ FOOTER ══ */
+    footer{background:#050505;border-top:1px solid var(--border)}
+    .fi{max-width:1320px;margin:0 auto;padding:64px 40px 48px;display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:48px}
+    .flogo img{height:32px;opacity:.8}
+    .ftag{font-size:13px;color:rgba(255,255,255,.32);line-height:1.7;margin-top:14px;max-width:240px}
+    .fsoc{margin-top:20px}
+    .fsoc a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--border2);border-radius:3px;color:rgba(255,255,255,.35);transition:all .2s;margin-right:6px}
+    .fsoc a:hover{border-color:var(--red);color:var(--red)}
+    .fcl{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.22);margin-bottom:18px}
+    .flinks{display:flex;flex-direction:column;gap:10px}
+    .flinks a{font-size:13px;color:rgba(255,255,255,.42);transition:color .2s}
+    .flinks a:hover{color:var(--w)}
+    .fci{margin-bottom:16px}
+    .fcil{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.22);margin-bottom:4px}
+    .fciv{font-size:13px;font-weight:600;color:rgba(255,255,255,.55)}
+    .fciv a{color:inherit;transition:color .2s}
+    .fciv a:hover{color:var(--w)}
+    .fbot{border-top:1px solid var(--border);padding:20px 40px;max-width:1320px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+    .fcp{font-size:11px;color:rgba(255,255,255,.18)}
+    .fbl{display:flex;gap:20px}
+    .fbl a{font-size:11px;color:rgba(255,255,255,.18);transition:color .2s}
+    .fbl a:hover{color:rgba(255,255,255,.5)}
+
+    /* Mobile CTA */
+    .mcta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:89;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(8,8,8,.97);backdrop-filter:blur(16px);border-top:1px solid var(--border)}
+    .mcta a{display:block;background:var(--red);color:#fff;text-align:center;padding:14px;border-radius:3px;font-weight:700;font-size:15px}
+
+    /* Responsive */
+    @media(max-width:1100px){
+      .reg-box{grid-template-columns:1fr;gap:48px;padding:56px 40px}
+    }
+    @media(max-width:900px){
+      :root{--nav-h:56px}
+      body{cursor:auto}
+      #cd,#cr{display:none}
+      nav{background:rgba(8,8,8,.97);backdrop-filter:blur(16px)}
+      .nl{display:none}
+      .ham{display:flex}
+      section{padding:56px 0}
+      .wrap{padding:0 24px}
+      .hinner{padding:0 24px}
+      .hh1{font-size:clamp(48px,10vw,80px)}
+      .hfoot{flex-direction:column}
+      .hstat{border-right:none;border-bottom:1px solid var(--border);padding:24px}
+      .hstat:last-child{border:none}
+      .jobs-grid,.skeleton-grid{grid-template-columns:1fr}
+      .why-grid{grid-template-columns:1fr}
+      .fi{grid-template-columns:1fr 1fr;gap:32px;padding:48px 24px 36px}
+      .fbrand{grid-column:1/-1}
+      .fbot{padding:16px 24px}
+      .mcta{display:block}
+      footer{padding-bottom:76px}
+    }
+    @media(max-width:640px){
+      section{padding:56px 0}
+      .wrap{padding:0 18px}
+      .filter-tabs{gap:6px}
+      .filter-tab{padding:7px 14px;font-size:11px}
+      .fi{grid-template-columns:1fr}
+      .hh1{font-size:clamp(42px,12vw,64px)}
+    }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+    /* Noise */
+    body::before{content:'';position:fixed;inset:0;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;opacity:.4}
+  </style>
+</head>
+<body>
+
+  <div id="cd"></div><div id="cr"></div>
+  <div id="pb"></div>
+
+  <!-- Nav -->
+  <nav id="nav">
+    <div class="ni">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Finch Talent Solutions" /></a>
+      <ul class="nl">
+        <li><a href="hire.html">Employers</a></li>
+        <li><a href="candidates.html">Candidates</a></li>
+        <li><a href="careers.html" class="nact nav-live"><span class="nav-live-dot"></span>Live Jobs</a></li>
+        <li class="ndd">
+          <a>Resources</a>
+          <ul class="ddm">
+            <span class="ddl">Guides</span>
+            <li><a href="fm-salary-guide-2026.html">FM Salary Guide 2026</a></li>
+            <li><a href="fire-security-salary-survey-2026.html">Fire &amp; Security Survey 2026</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#contact" class="ncta">Get in Touch</a></li>
+      </ul>
+      <div class="ham" id="ham"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="mmenu" id="mmenu">
+    <a href="hire.html">Employers</a>
+    <a href="candidates.html">Candidates</a>
+    <a href="careers.html" style="color:#fff;font-weight:700">Live Jobs</a>
+    <a href="fm-salary-guide-2026.html">FM Salary Guide 2026</a>
+    <a href="fire-security-salary-survey-2026.html">Fire &amp; Security Survey 2026</a>
+    <a href="index.html#contact" class="ncta">Get in Touch</a>
+  </div>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hbg" id="hbg"></div>
+    <!-- Local hero video — effects.js overlays particles/beams/smoke on top -->
+    <div class="hvid" id="heroVid" style="opacity:0;transition:opacity 1.4s ease">
+      <video autoplay loop muted playsinline preload="auto">
+        <source src="videos/hero-careers.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="hgrid"></div>
+    <div class="hacc"></div>
+    <div class="hinner">
+      <div class="hkicker"><span class="hkicker-line"></span>Live Jobs</div>
+      <h1 class="hh1">
+        <span class="hl">Your next role.</span>
+        <span class="hl"><em>Found</em></span>
+        <span class="hl"><span class="soft">differently.</span></span>
+      </h1>
+      <p class="hdesc">Every role we work on is placed by a specialist who knows your sector — not a generalist putting your CV through a sieve.</p>
+      <div class="hbtns">
+        <a href="#jobs" class="btn btn-r">
+          <span>Browse Live Roles</span>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#register" class="btn btn-o">Register Interest</a>
+      </div>
+    </div>
+    <div class="hfoot">
+      <div class="hstat">
+        <div class="hstat-v">FM</div>
+        <div class="hstat-l">Facilities Management</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-v">M&amp;E</div>
+        <div class="hstat-l">Mechanical &amp; Electrical</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-v">F&amp;S</div>
+        <div class="hstat-l">Fire &amp; Security</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-v">Perm <em style="color:var(--red);font-style:normal">&amp;</em> Contract</div>
+        <div class="hstat-l">Permanent and contract roles</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="mwrap" aria-hidden="true">
+    <div class="mtrack">
+      <div class="mitem">Facilities Management<span class="mdot"></span></div>
+      <div class="mitem">Building Services<span class="mdot"></span></div>
+      <div class="mitem">Fire &amp; Security<span class="mdot"></span></div>
+      <div class="mitem">Mechanical &amp; Electrical<span class="mdot"></span></div>
+      <div class="mitem">Engineering<span class="mdot"></span></div>
+      <div class="mitem">Construction<span class="mdot"></span></div>
+      <div class="mitem">Perm &amp; Contract<span class="mdot"></span></div>
+      <div class="mitem">UK &amp; Worldwide<span class="mdot"></span></div>
+      <div class="mitem">Facilities Management<span class="mdot"></span></div>
+      <div class="mitem">Building Services<span class="mdot"></span></div>
+      <div class="mitem">Fire &amp; Security<span class="mdot"></span></div>
+      <div class="mitem">Mechanical &amp; Electrical<span class="mdot"></span></div>
+      <div class="mitem">Engineering<span class="mdot"></span></div>
+      <div class="mitem">Construction<span class="mdot"></span></div>
+      <div class="mitem">Perm &amp; Contract<span class="mdot"></span></div>
+      <div class="mitem">UK &amp; Worldwide<span class="mdot"></span></div>
+    </div>
+  </div>
+
+  <!-- Live Jobs -->
+  <section id="jobs">
+    <div class="wrap">
+      <div class="jobs-header rev">
+        <div class="jobs-header-left">
+          <div class="live-badge"><span class="live-dot"></span> Live roles — updated regularly</div>
+          <div class="tag">Current Opportunities</div>
+          <h2 class="sec-h">Roles we're actively working.</h2>
+          <p class="sec-sub">Every position is handled personally. You'll speak directly to Jack Finch — the consultant doing the actual search.</p>
+        </div>
+      </div>
+
+      <!-- Filter tabs -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" data-filter="all">All Roles</button>
+        <button class="filter-tab" data-filter="facilities">Facilities Management</button>
+        <button class="filter-tab" data-filter="building">Building Services</button>
+        <button class="filter-tab" data-filter="fire">Fire &amp; Security</button>
+        <button class="filter-tab" data-filter="engineering">Engineering</button>
+        <button class="filter-tab" data-filter="construction">Construction</button>
+        <button class="filter-tab" data-filter="sales">Sales</button>
+      </div>
+
+      <p class="job-count-text"><span id="job-count">—</span> roles currently available</p>
+
+      <!-- Loading skeleton -->
+      <div class="skeleton-grid" id="jobsSkeleton">
+        <div class="skeleton-card"><div class="skel skel-label"></div><div class="skel skel-title"></div><div class="skel skel-title-2"></div><div class="skel skel-meta"></div><div class="skel skel-line"></div><div class="skel skel-line"></div><div class="skel skel-line-short"></div><div class="skel skel-btn"></div></div>
+        <div class="skeleton-card"><div class="skel skel-label"></div><div class="skel skel-title"></div><div class="skel skel-title-2"></div><div class="skel skel-meta"></div><div class="skel skel-line"></div><div class="skel skel-line"></div><div class="skel skel-line-short"></div><div class="skel skel-btn"></div></div>
+        <div class="skeleton-card"><div class="skel skel-label"></div><div class="skel skel-title"></div><div class="skel skel-title-2"></div><div class="skel skel-meta"></div><div class="skel skel-line"></div><div class="skel skel-line"></div><div class="skel skel-line-short"></div><div class="skel skel-btn"></div></div>
+      </div>
+
+      <!-- Jobs grid (populated by JS) -->
+      <div class="jobs-grid" id="jobsGrid" style="display:none"></div>
+    </div>
+  </section>
+
+  <!-- Why register with Finch -->
+  <section id="why">
+    <div class="wrap">
+      <div class="rev">
+        <div class="tag">Candidates</div>
+        <h2 class="sec-h">Why register<br>with Finch?</h2>
+        <p class="sec-sub">We work differently from the big agencies. Here's what that means for you.</p>
+      </div>
+      <div class="why-grid" style="margin-top:16px">
+        <div class="wc rev d1">
+          <div class="wc-n">01</div>
+          <h3 class="wc-t">You speak to the person doing the search</h3>
+          <p class="wc-d">No call centres. No being handed between consultants. Jack Finch handles every role personally — from first conversation to offer accepted.</p>
+        </div>
+        <div class="wc rev d2">
+          <div class="wc-n">02</div>
+          <h3 class="wc-t">Sector specialist, not a generalist</h3>
+          <p class="wc-d">We only work in FM, building services, fire &amp; security and engineering. That means we know the market, the clients, and what good looks like in your discipline.</p>
+        </div>
+        <div class="wc rev d3">
+          <div class="wc-n">03</div>
+          <h3 class="wc-t">Confidential, always</h3>
+          <p class="wc-d">Your search is handled with absolute discretion. We never share your details without your explicit consent, and we never carpet-bomb your CV across the market.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Register Interest -->
+  <section id="register">
+    <div class="wrap">
+      <div class="reg-box rev">
+        <div>
+          <div class="tag">Don't See Your Role?</div>
+          <h2 class="reg-h2">Register your interest for future opportunities.</h2>
+          <p class="reg-desc">Send us your details and we'll keep you in mind when the right role comes up. No spam, no irrelevant roles — just a genuine conversation when something fits.</p>
+          <div class="reg-stats">
+            <div>
+              <div class="reg-stat-v">Perm <em style="color:var(--red);font-style:normal">&amp;</em> Contract</div>
+              <div class="reg-stat-l">All placement types covered</div>
+            </div>
+            <div>
+              <div class="reg-stat-v">1:1</div>
+              <div class="reg-stat-l">Direct consultant access</div>
+            </div>
+            <div>
+              <div class="reg-stat-v">UK</div>
+              <div class="reg-stat-l">Worldwide coverage</div>
+            </div>
+          </div>
+          <div class="reg-promise">
+            <div class="reg-promise-t">Our promise to you</div>
+            <p class="reg-promise-d">Your CV is never sent anywhere without your explicit consent. We won't call you about roles that don't match. No mass mailouts, no wasted time.</p>
+          </div>
+        </div>
+        <div>
+          <!-- Success state -->
+          <div class="form-success" id="formSuccess">
+            <div class="form-success-icon">✅</div>
+            <div class="form-success-title">Got it — thanks!</div>
+            <p class="form-success-sub">Jack will review your details and be in touch when the right role comes up. If you attached a CV, it's landed safely in his inbox.</p>
+          </div>
+
+          <!-- Form -->
+          <form class="register-form" id="registerForm" enctype="multipart/form-data">
+            <input class="reg-input" type="text"  name="name"        placeholder="Full Name *"              required />
+            <input class="reg-input" type="email" name="email"       placeholder="Email Address *"          required />
+            <input class="reg-input" type="tel"   name="phone"       placeholder="Phone Number" />
+            <input class="reg-input" type="text"  name="currentRole" placeholder="Current Role / Discipline" />
+            <select class="reg-input" name="sector" style="cursor:pointer">
+              <option value="" disabled selected>Preferred Sector</option>
+              <option>Facilities Management</option>
+              <option>Building Services</option>
+              <option>Fire &amp; Security</option>
+              <option>Engineering &amp; Manufacturing</option>
+              <option>Construction &amp; Built Environment</option>
+              <option>Sector-Aligned Sales</option>
+            </select>
+
+            <!-- CV upload -->
+            <div class="cv-drop-zone" id="cvDropZone">
+              <input type="file" name="cv" id="cvInput" accept=".pdf,.doc,.docx" />
+              <div id="cvEmpty">
+                <div class="cv-drop-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                </div>
+                <div class="cv-drop-title">Attach your CV <span style="color:rgba(255,255,255,.25);font-weight:400">(optional)</span></div>
+                <div class="cv-drop-sub">Drag &amp; drop or click to browse &nbsp;·&nbsp; PDF, DOC, DOCX &nbsp;·&nbsp; Max 5MB</div>
+              </div>
+              <div class="cv-file-info" id="cvFileInfo">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                <span class="cv-file-name" id="cvFileName"></span>
+                <span class="cv-file-size" id="cvFileSize"></span>
+                <button type="button" class="cv-clear-btn" id="cvClear" onclick="clearCV(event)" title="Remove file">✕</button>
+              </div>
+            </div>
+
+            <div class="form-error-msg" id="formError"></div>
+
+            <button type="button" class="reg-submit" id="submitBtn" onclick="handleRegister()">
+              Register Interest →
+            </button>
+            <p class="reg-note">Your details are handled confidentially. We'll only contact you about relevant opportunities.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="fi">
+      <div class="fbrand">
+        <div class="flogo"><img src="images/logo.png" alt="Finch Talent Solutions" /></div>
+        <p class="ftag">Specialist recruitment for FM, Building Services, Fire &amp; Security, and the wider built environment. Based in the UK. Working worldwide.</p>
+        <div class="fsoc">
+          <a href="https://linkedin.com/in/finchtalent" target="_blank" rel="noopener" title="LinkedIn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="mailto:jack@finchtalent.com" title="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="fcl">Navigate</div>
+        <div class="flinks">
+          <a href="index.html#about">About</a>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#sectors">Sectors</a>
+          <a href="hire.html">Employers</a>
+          <a href="candidates.html">Candidates</a>
+          <a href="careers.html">Live Roles</a>
+        </div>
+      </div>
+      <div>
+        <div class="fcl">Resources</div>
+        <div class="flinks">
+          <a href="fm-salary-guide-2026.html">FM Salary Guide 2026</a>
+          <a href="fire-security-salary-survey-2026.html">Fire &amp; Security Survey 2026</a>
+        </div>
+      </div>
+      <div>
+        <div class="fcl">Get in Touch</div>
+        <div class="fci">
+          <div class="fcil">Email</div>
+          <div class="fciv"><a href="mailto:jack@finchtalent.com">jack@finchtalent.com</a></div>
+        </div>
+        <div class="fci">
+          <div class="fcil">Phone</div>
+          <div class="fciv"><a href="tel:07877991726">07877 991726</a></div>
+        </div>
+        <div class="fci">
+          <div class="fcil">Location</div>
+          <div class="fciv">UK Based &nbsp;·&nbsp; Worldwide</div>
+        </div>
+      </div>
+    </div>
+    <div class="fbot">
+      <p class="fcp">&copy; 2026 Finch Talent Solutions Ltd. All rights reserved.</p>
+      <div class="fbl">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile CTA -->
+  <div class="mcta">
+    <a href="mailto:jack@finchtalent.com">Email Jack Directly →</a>
+  </div>
+
+  <script src="animations.js" defer></script>
+  <script src="effects.js" defer></script>
+  <script src="smoke.js" defer></script>
+
+  <script>
+    /* ─────────────────────────────────────────
+       JOBS — loaded from jobs.js
+    ───────────────────────────────────────── */
+    const SECTOR_LABELS = {
+      facilities:   'Facilities Management',
+      building:     'Building Services',
+      fire:         'Fire & Security',
+      engineering:  'Engineering',
+      construction: 'Construction',
+      sales:        'Sector Sales'
+    };
+
+    let allJobs      = (window.FINCH_JOBS && Array.isArray(window.FINCH_JOBS)) ? window.FINCH_JOBS : [];
+    let activeFilter = 'all';
+
+    function loadJobs() {
+      document.getElementById('jobsSkeleton').style.display = 'none';
+      renderJobs(allJobs);
+    }
+
+    function stripHtml(html) {
+      const tmp = document.createElement('div');
+      tmp.innerHTML = html || '';
+      return tmp.textContent || tmp.innerText || '';
+    }
+
+    function renderJobs(jobs) {
+      const grid  = document.getElementById('jobsGrid');
+      const count = document.getElementById('job-count');
+
+      grid.style.display = 'grid';
+      count.textContent  = jobs.length;
+
+      if (!jobs.length) {
+        grid.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">🔍</div>
+            <div class="empty-title">${activeFilter === 'all' ? 'No live roles right now.' : 'No roles in this sector right now.'}</div>
+            <p class="empty-desc">We work on new positions constantly. Register your interest below and Jack will be in touch when the right role comes up.</p>
+            <a href="#register" style="display:inline-block;background:var(--red);color:#fff;padding:14px 28px;border-radius:2px;font-weight:700;font-size:13px;margin-top:8px;letter-spacing:.04em">Register Interest →</a>
+          </div>`;
+        return;
+      }
+
+      grid.innerHTML = jobs.map((job, i) => {
+        const label   = SECTOR_LABELS[job.sector] || 'Specialist Role';
+        const date    = formatDate(job.posted);
+        const rawText = stripHtml(job.description || '');
+        const snippet = rawText.slice(0, 200).trim() + (rawText.length > 200 ? '…' : '');
+        let reqHtml = '';
+        if (typeof job.requirements === 'string' && job.requirements.trim()) {
+          reqHtml = `<div class="job-reqs-html">${job.requirements}</div>`;
+        } else if (Array.isArray(job.requirements) && job.requirements.length) {
+          reqHtml = `<ul class="job-reqs">${job.requirements.slice(0,3).map(r=>`<li>${escHTML(r)}</li>`).join('')}</ul>`;
+        }
+
+        return `
+          <div class="job-card rev ${i < 3 ? 'd' + (i+1) : ''}" data-sector="${job.sector}"
+               onclick="window.location.href='job.html?id=${job.id}'" role="link" tabindex="0"
+               onkeypress="if(event.key==='Enter')window.location.href='job.html?id=${job.id}'">
+            <div class="job-sector">${label}</div>
+            <h3 class="job-title">${escHTML(job.title)}</h3>
+            <div class="job-meta">
+              <span class="job-meta-item">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                ${escHTML(job.location || 'United Kingdom')}
+              </span>
+              <span class="job-meta-item">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                ${escHTML(job.salary || '')}
+              </span>
+              ${date ? `<span class="job-meta-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>${date}</span>` : ''}
+            </div>
+            <p class="job-snippet">${escHTML(snippet)}</p>
+            <div class="job-footer">
+              <span class="job-type">${escHTML(job.type || 'Permanent')}</span>
+              <span class="job-apply">
+                View Role
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </div>`;
+      }).join('');
+
+      setTimeout(() => {
+        document.querySelectorAll('.job-card').forEach(el => revealObs.observe(el));
+      }, 50);
+
+      /* ItemList structured data */
+      const existingSchema = document.getElementById('jobListSchema');
+      if (existingSchema) existingSchema.remove();
+      if (allJobs.length) {
+        const listSchema = {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          "name": "Live Recruitment Vacancies — Finch Talent Solutions",
+          "url": "https://finchtalent.com/careers.html",
+          "numberOfItems": allJobs.length,
+          "itemListElement": allJobs.map((job, idx) => ({
+            "@type": "ListItem",
+            "position": idx + 1,
+            "url": `https://finchtalent.com/job.html?id=${job.id}`,
+            "name": job.title
+          }))
+        };
+        const schemaEl = document.createElement('script');
+        schemaEl.type = 'application/ld+json';
+        schemaEl.id = 'jobListSchema';
+        schemaEl.textContent = JSON.stringify(listSchema);
+        document.head.appendChild(schemaEl);
+      }
+    }
+
+    /* Filter logic */
+    document.getElementById('filterTabs').addEventListener('click', e => {
+      const btn = e.target.closest('.filter-tab');
+      if (!btn) return;
+      document.querySelectorAll('.filter-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      const filtered = activeFilter === 'all'
+        ? allJobs
+        : allJobs.filter(j => j.sector === activeFilter);
+      renderJobs(filtered);
+    });
+
+    /* Helpers */
+    function escHTML(str) {
+      return String(str || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+    function formatDate(dateStr) {
+      if (!dateStr) return '';
+      const d = new Date(dateStr);
+      if (isNaN(d)) return '';
+      const diff = Math.floor((Date.now() - d) / 86400000);
+      if (diff === 0) return 'Today';
+      if (diff === 1) return 'Yesterday';
+      if (diff < 7)  return diff + ' days ago';
+      if (diff < 30) return Math.floor(diff/7) + ' week' + (Math.floor(diff/7) > 1 ? 's' : '') + ' ago';
+      return d.toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+    }
+
+    /* ─────────────────────────────────────────
+       FORMSPREE
+    ───────────────────────────────────────── */
+    const FORMSPREE_ID = 'xnjwwawv';
+
+    loadJobs();
+
+    async function handleRegister() {
+      const form      = document.getElementById('registerForm');
+      const submitBtn = document.getElementById('submitBtn');
+      const errorEl   = document.getElementById('formError');
+
+      const name  = form.querySelector('[name="name"]').value.trim();
+      const email = form.querySelector('[name="email"]').value.trim();
+      if (!name)  { shakeField(form.querySelector('[name="name"]'),  'Please enter your name');  return; }
+      if (!email) { shakeField(form.querySelector('[name="email"]'), 'Please enter your email'); return; }
+
+      const cvInput = document.getElementById('cvInput');
+      if (cvInput.files[0]) {
+        const file = cvInput.files[0];
+        const ext  = file.name.split('.').pop().toLowerCase();
+        if (!['pdf','doc','docx'].includes(ext)) { showFormError('Please attach a PDF, DOC or DOCX file.'); return; }
+        if (file.size > 5 * 1024 * 1024)         { showFormError('CV must be under 5MB.'); return; }
+      }
+
+      errorEl.style.display = 'none';
+      submitBtn.disabled    = true;
+      submitBtn.innerHTML   = '<span class="spinner"></span> Sending…';
+
+      if (!FORMSPREE_ID || FORMSPREE_ID === 'YOUR_FORM_ID') {
+        const sector  = form.querySelector('[name="sector"]').value;
+        const phone   = form.querySelector('[name="phone"]').value.trim();
+        const role    = form.querySelector('[name="currentRole"]').value.trim();
+        const subject = encodeURIComponent('Candidate Registration — ' + name);
+        const body    = encodeURIComponent(
+          'Name: ' + name + '\nEmail: ' + email +
+          (phone  ? '\nPhone: '  + phone  : '') +
+          (role   ? '\nRole: '   + role   : '') +
+          (sector ? '\nSector: ' + sector : '') +
+          (cvInput.files[0] ? '\n\nCV: ' + cvInput.files[0].name + ' (please attach manually)' : '')
+        );
+        window.location.href = `mailto:jack@finchtalent.com?subject=${subject}&body=${body}`;
+        showSuccess();
+        return;
+      }
+
+      try {
+        const formData = new FormData(form);
+        const res  = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+          method: 'POST', body: formData, headers: { 'Accept': 'application/json' }
+        });
+        const json = await res.json();
+        if (res.ok) {
+          showSuccess();
+        } else {
+          const msg = json.errors ? json.errors.map(e => e.message).join(', ') : 'Submission failed. Please email jack@finchtalent.com directly.';
+          showFormError(msg);
+          resetBtn();
+        }
+      } catch (err) {
+        showFormError('Network error — please check your connection or email jack@finchtalent.com directly.');
+        resetBtn();
+      }
+    }
+
+    function showSuccess() {
+      document.getElementById('registerForm').style.display = 'none';
+      document.getElementById('formSuccess').style.display  = 'block';
+    }
+    function showFormError(msg) {
+      const el = document.getElementById('formError');
+      el.textContent   = msg;
+      el.style.display = 'block';
+    }
+    function resetBtn() {
+      const btn = document.getElementById('submitBtn');
+      btn.disabled  = false;
+      btn.innerHTML = 'Register Interest →';
+    }
+    function shakeField(el, msg) {
+      el.style.borderColor = 'var(--red)';
+      el.style.boxShadow   = '0 0 0 2px rgba(255,88,69,.18)';
+      el.focus();
+      setTimeout(() => { el.style.borderColor = ''; el.style.boxShadow = ''; }, 2000);
+      showFormError(msg);
+    }
+
+    /* CV drag & drop */
+    const dropZone = document.getElementById('cvDropZone');
+    const cvInput  = document.getElementById('cvInput');
+
+    dropZone.addEventListener('dragover',  e => { e.preventDefault(); dropZone.classList.add('dragover'); });
+    dropZone.addEventListener('dragleave', ()  => dropZone.classList.remove('dragover'));
+    dropZone.addEventListener('drop', e => {
+      e.preventDefault();
+      dropZone.classList.remove('dragover');
+      if (e.dataTransfer.files[0]) { cvInput.files = e.dataTransfer.files; showFileInfo(e.dataTransfer.files[0]); }
+    });
+    cvInput.addEventListener('change', () => { if (cvInput.files[0]) showFileInfo(cvInput.files[0]); });
+
+    function showFileInfo(file) {
+      document.getElementById('cvEmpty').style.display    = 'none';
+      document.getElementById('cvFileInfo').style.display = 'flex';
+      document.getElementById('cvFileName').textContent   = file.name;
+      document.getElementById('cvFileSize').textContent   = formatFileSize(file.size);
+      dropZone.classList.add('has-file');
+    }
+    function clearCV(e) {
+      e.stopPropagation();
+      cvInput.value = '';
+      document.getElementById('cvEmpty').style.display    = 'block';
+      document.getElementById('cvFileInfo').style.display = 'none';
+      dropZone.classList.remove('has-file');
+      document.getElementById('formError').style.display  = 'none';
+    }
+    function formatFileSize(bytes) {
+      if (bytes < 1024)        return bytes + ' B';
+      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(0) + ' KB';
+      return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+    }
+
+    /* Nav */
+    document.getElementById('ham').addEventListener('click', () => {
+      document.getElementById('ham').classList.toggle('open');
+      document.getElementById('mmenu').classList.toggle('open');
+    });
+
+    const nav   = document.getElementById('nav');
+    let lastY   = 0;
+    let dx = 0, dy = 0, rx = 0, ry = 0;
+
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      nav.classList.toggle('scrolled', y > 40);
+      if (window.innerWidth <= 900) nav.classList.toggle('up', y > lastY && y > 80);
+      lastY = y;
+      const h = document.documentElement;
+      document.getElementById('pb').style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+      /* Hero parallax */
+      const hbg = document.getElementById('hbg');
+      if (hbg) hbg.style.transform = 'translateY(' + Math.round(y * .3) + 'px)';
+    }, { passive: true });
+
+    /* Scroll reveal */
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+    document.querySelectorAll('.rev').forEach(el => revealObs.observe(el));
+
+    /* Custom cursor */
+    (function() {
+      if (window.innerWidth <= 900) return;
+      const dot = document.getElementById('cd');
+      const ring = document.getElementById('cr');
+      document.addEventListener('mousemove', e => {
+        dx = e.clientX; dy = e.clientY;
+        dot.style.transform = `translate(${dx}px,${dy}px) translate(-50%,-50%)`;
+        document.body.classList.add('con');
+      }, { passive: true });
+      (function loop() {
+        rx += (dx - rx) * .1; ry += (dy - ry) * .1;
+        ring.style.transform = `translate(${rx.toFixed(1)}px,${ry.toFixed(1)}px) translate(-50%,-50%)`;
+        requestAnimationFrame(loop);
+      })();
+      document.addEventListener('mousedown', () => document.body.classList.add('cex'));
+      document.addEventListener('mouseup',   () => document.body.classList.remove('cex'));
+      document.querySelectorAll('a,button,.job-card,.wc').forEach(el => {
+        el.addEventListener('mouseenter', () => document.body.classList.add('cex'));
+        el.addEventListener('mouseleave', () => document.body.classList.remove('cex'));
+      });
+    })();
+  </script>
+  <script src="chatbot.js" defer></script>
+</body>
+</html>

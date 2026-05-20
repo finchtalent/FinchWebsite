@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Finch Talent Solutions | FM & Building Services Recruitment Agency UK</title>
+  <meta name="description" content="Finch Talent Solutions is a specialist recruitment agency for facilities management, building services, fire & security and engineering. Permanent and contract placements, UK &amp; worldwide. Speak directly to a senior consultant every time." />
+  <meta name="keywords" content="facilities management recruitment, FM recruiter UK, building services recruitment agency, fire and security recruitment, engineering recruitment, permanent recruitment, FM jobs, building services jobs, retained search UK, embedded recruitment, specialist recruiter" />
+  <meta name="author" content="Jack Finch, Finch Talent Solutions" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://finchtalent.com/" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="images/favicon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Finch Talent Solutions" />
+  <meta property="og:title" content="Finch Talent Solutions | FM & Building Services Recruitment Agency" />
+  <meta property="og:description" content="Boutique recruitment for facilities management, building services, fire & security and engineering. Senior expertise. Permanent and contract placements. UK based, worldwide coverage." />
+  <meta property="og:url" content="https://finchtalent.com/" />
+  <meta property="og:image" content="https://finchtalent.com/images/hero-bg.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Finch Talent Solutions | FM & Building Services Recruitment" />
+  <meta name="twitter:description" content="Boutique recruitment for FM, building services, fire & security and engineering. UK based, worldwide coverage." />
+  <meta name="twitter:image" content="https://finchtalent.com/images/hero-bg.jpg" />
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":["LocalBusiness","EmploymentAgency"],"@id":"https://finchtalent.com/#business","name":"Finch Talent Solutions","description":"Boutique specialist recruitment consultancy for facilities management, building services, fire & security, engineering, construction and sector-aligned sales. Permanent and contract placements. UK based with worldwide coverage.","url":"https://finchtalent.com","logo":"https://finchtalent.com/images/logo.png","image":"https://finchtalent.com/images/hero-bg.jpg","telephone":"+447877991726","email":"jack@finchtalent.com","address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":["GB","Worldwide"],"sameAs":["https://www.linkedin.com/in/finchtalent"]},{"@type":"Person","@id":"https://finchtalent.com/#jack-finch","name":"Jack Finch","jobTitle":"Founder & Lead Consultant","worksFor":{"@id":"https://finchtalent.com/#business"},"email":"jack@finchtalent.com","telephone":"+447877991726","sameAs":["https://www.linkedin.com/in/finchtalent"]},{"@type":"WebSite","@id":"https://finchtalent.com/#website","url":"https://finchtalent.com","name":"Finch Talent Solutions","publisher":{"@id":"https://finchtalent.com/#business"}}]}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="images/hero-bg.jpg" />
+
+  <style>
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html, body { height:100%; overflow:hidden; }
+    body {
+      font-family:'Inter', sans-serif;
+      background:#050505; color:#fff;
+      -webkit-font-smoothing:antialiased;
+      cursor:none;
+    }
+    a { text-decoration:none; color:inherit; }
+
+    /* ── VEIL ── */
+    #veil {
+      position:fixed; inset:0; background:#050505;
+      z-index:200; pointer-events:none;
+      animation:veilOut 1.1s cubic-bezier(.7,0,.3,1) .1s both;
+    }
+    @keyframes veilOut { to { opacity:0; } }
+
+    /* ── CURSOR ── */
+    #cur-dot, #cur-ring {
+      position:fixed; border-radius:50%;
+      pointer-events:none; z-index:9999;
+      transform:translate(-50%,-50%); opacity:0;
+    }
+    #cur-dot  { width:5px; height:5px; background:#ff5845; transition:opacity .4s; }
+    #cur-ring {
+      width:36px; height:36px; border:1px solid rgba(255,88,69,.4);
+      transition:opacity .4s, width .45s cubic-bezier(.16,1,.3,1),
+                 height .45s cubic-bezier(.16,1,.3,1), border-color .35s;
+    }
+    body.cursor-on  #cur-dot,
+    body.cursor-on  #cur-ring { opacity:1; }
+    body.cursor-exp #cur-ring { width:54px; height:54px; border-color:rgba(255,88,69,.7); }
+
+    /* ── LOGO ── */
+    .logotype {
+      position:fixed; top:32px; left:44px;
+      z-index:100; pointer-events:none;
+      animation:logoIn .8s cubic-bezier(.16,1,.3,1) .5s both;
+    }
+    @keyframes logoIn {
+      from { opacity:0; transform:translateY(-14px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    .logotype img { height:34px; display:block; }
+
+    /* ── FULLSCREEN VIDEO BACKGROUND ── */
+    #bg-wrap {
+      position:fixed; inset:0; z-index:0; overflow:hidden;
+    }
+    /* Fallback photo while video loads */
+    #bg-photo {
+      position:absolute; inset:0;
+      background:url('images/hero-bg.jpg') center/cover no-repeat;
+      transition:opacity 1.8s ease;
+    }
+    #bg-photo::after {
+      content:''; position:absolute; inset:0;
+      background:linear-gradient(145deg,
+        rgba(190,34,12,.52) 0%,
+        rgba(8,8,8,.88)    55%,
+        rgba(5,5,5,.97)   100%);
+    }
+    /* Video layer */
+    #bg-vid {
+      position:absolute; inset:0;
+      opacity:0; transition:opacity 1.8s ease;
+    }
+    #bg-vid video {
+      width:100%; height:100%;
+      object-fit:cover; display:block;
+    }
+
+    /* ── SPLIT ── */
+    .split {
+      display:flex; width:100vw; height:100vh; position:relative; z-index:1;
+      animation:fadeIn .9s ease .1s both;
+    }
+    @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+
+    /* ── PANELS ── */
+    .panel {
+      flex:1; position:relative; overflow:hidden;
+      display:flex; align-items:flex-end;
+      cursor:none;
+      transition:flex .75s cubic-bezier(.16,1,.3,1);
+      --mx:50%; --my:80%;
+    }
+    .split:has(.panel:hover) .panel       { flex:.32; }
+    .split:has(.panel:hover) .panel:hover { flex:.68; }
+
+    /* colour overlays on top of the live video */
+    .panel-ov {
+      position:absolute; inset:0; z-index:0; pointer-events:none;
+    }
+    .panel-left  .panel-ov {
+      background:linear-gradient(160deg,
+        rgba(210,48,22,.84) 0%,
+        rgba(120,16,4,.91)  40%,
+        rgba(3,3,3,.97)    100%);
+    }
+    .panel-right .panel-ov {
+      background:linear-gradient(160deg,
+        rgba(3,3,3,.97)   0%,
+        rgba(12,12,12,.93) 55%,
+        rgba(3,3,3,.97)   100%);
+      transition:opacity .6s;
+    }
+    .panel-right:hover .panel-ov { opacity:.82; }
+
+    /* grain */
+    .panel::before {
+      content:''; position:absolute; inset:0; z-index:1; pointer-events:none;
+      background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+    }
+
+    /* cursor spotlight */
+    .panel-light {
+      position:absolute; inset:0; z-index:2; pointer-events:none;
+      background:radial-gradient(circle 460px at var(--mx) var(--my),
+        rgba(255,88,69,.12) 0%, transparent 70%);
+      opacity:0; transition:opacity .6s;
+    }
+    .panel-right .panel-light {
+      background:radial-gradient(circle 460px at var(--mx) var(--my),
+        rgba(255,255,255,.06) 0%, transparent 70%);
+    }
+    .panel:hover .panel-light { opacity:1; }
+
+    /* diagonal sheen sweep */
+    .panel-sheen {
+      position:absolute; inset:0; z-index:3; pointer-events:none; overflow:hidden;
+    }
+    .panel-sheen::after {
+      content:''; position:absolute;
+      top:0; left:-120%; width:55%; height:100%;
+      background:linear-gradient(105deg, transparent 30%, rgba(255,255,255,.03) 50%, transparent 70%);
+      transform:skewX(-10deg);
+      animation:sheen 9s ease-in-out infinite;
+    }
+    .panel-right .panel-sheen::after { animation-delay:4.5s; }
+    @keyframes sheen { 0%,55% { left:-120%; } 100% { left:160%; } }
+
+    /* left red accent bar */
+    .panel-left::after {
+      content:''; position:absolute; top:0; left:0; bottom:0; width:3px;
+      background:linear-gradient(to bottom, transparent, #ff5845 25%, #ff5845 75%, transparent);
+      z-index:10;
+      animation:barIn .6s cubic-bezier(.16,1,.3,1) 1s both;
+    }
+    @keyframes barIn { from { transform:scaleY(0); } to { transform:scaleY(1); } }
+
+    /* ── PANEL CONTENT ── */
+    .panel-inner {
+      position:relative; z-index:10;
+      padding:0 64px 72px; width:100%;
+    }
+
+    .panel-num {
+      font-size:10px; font-weight:600; letter-spacing:.3em;
+      text-transform:uppercase; color:rgba(255,255,255,.25);
+      margin-bottom:28px;
+      transition:color .4s, letter-spacing .5s;
+      animation:slideUp .7s cubic-bezier(.16,1,.3,1) both; overflow:hidden;
+    }
+    .panel-left  .panel-num { animation-delay:.75s; }
+    .panel-right .panel-num { animation-delay:.9s;  }
+    @keyframes slideUp {
+      from { transform:translateY(100%); opacity:0; }
+      to   { transform:translateY(0); opacity:1; }
+    }
+    .panel:hover .panel-num { color:rgba(255,255,255,.5); letter-spacing:.38em; }
+
+    .panel-h { margin-bottom:28px; }
+    .h-line {
+      overflow:hidden; display:block;
+      padding-bottom:.2em;
+    }
+    .h-line span, .h-line em {
+      display:block;
+      font-size:clamp(44px,5.8vw,92px);
+      font-weight:800; line-height:1.0;
+      letter-spacing:-.045em;
+      animation:lineReveal .9s cubic-bezier(.16,1,.3,1) both;
+      transition:letter-spacing .5s cubic-bezier(.16,1,.3,1), color .45s;
+    }
+    @keyframes lineReveal {
+      from { transform:translateY(108%); }
+      to   { transform:translateY(0); }
+    }
+    .panel-left  .h-line:nth-child(1) span { animation-delay:.85s; color:#fff; }
+    .panel-left  .h-line:nth-child(2) em  { animation-delay:1.0s;  font-style:italic; color:#fff; }
+    .panel-right .h-line:nth-child(1) span { animation-delay:1.0s;  color:rgba(255,255,255,.32); }
+    .panel-right .h-line:nth-child(2) em  { animation-delay:1.15s; font-style:italic; color:rgba(255,255,255,.2); }
+
+    .panel:hover .h-line span,
+    .panel:hover .h-line em { letter-spacing:-.035em; }
+    .panel-right:hover .h-line span { color:rgba(255,255,255,.82); }
+    .panel-right:hover .h-line em   { color:rgba(255,255,255,.6); }
+
+    .split:has(.panel-left:hover)  .panel-right .h-line span { color:rgba(255,255,255,.12); }
+    .split:has(.panel-left:hover)  .panel-right .h-line em   { color:rgba(255,255,255,.07); }
+    .split:has(.panel-right:hover) .panel-left  .h-line span { color:rgba(255,255,255,.55); }
+    .split:has(.panel-right:hover) .panel-left  .h-line em   { color:rgba(255,255,255,.55); }
+
+    .panel-p {
+      font-size:14px; line-height:1.75; max-width:380px;
+      margin-bottom:36px;
+      animation:fadeUp .8s cubic-bezier(.16,1,.3,1) both;
+      transition:color .45s;
+    }
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(14px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    .panel-left  .panel-p { color:rgba(255,255,255,.55); animation-delay:1.1s; }
+    .panel-right .panel-p { color:rgba(255,255,255,.22); animation-delay:1.25s; }
+    .panel-left:hover  .panel-p { color:rgba(255,255,255,.75); }
+    .panel-right:hover .panel-p { color:rgba(255,255,255,.5); }
+    .split:has(.panel-left:hover)  .panel-right .panel-p { color:rgba(255,255,255,.1); }
+    .split:has(.panel-right:hover) .panel-left  .panel-p { color:rgba(255,255,255,.4); }
+
+    .panel-cta {
+      display:inline-flex; align-items:center; gap:10px;
+      font-size:12px; font-weight:700; letter-spacing:.06em;
+      padding:12px 22px; border-radius:3px;
+      animation:fadeUp .7s cubic-bezier(.16,1,.3,1) both;
+      transition:gap .3s, transform .25s, box-shadow .25s,
+                 background .25s, color .25s, border-color .25s, opacity .4s;
+    }
+    .panel-left  .panel-cta { animation-delay:1.2s;  background:#fff; color:#111; border:1px solid transparent; }
+    .panel-right .panel-cta { animation-delay:1.35s; background:transparent; color:rgba(255,255,255,.45); border:1px solid rgba(255,255,255,.2); }
+    .panel-left:hover  .panel-cta { gap:16px; transform:translateY(-2px); box-shadow:0 8px 28px rgba(0,0,0,.4); }
+    .panel-right:hover .panel-cta { gap:16px; transform:translateY(-2px); color:#fff; border-color:rgba(255,255,255,.5); box-shadow:0 6px 20px rgba(0,0,0,.3); }
+    .split:has(.panel-left:hover)  .panel-right .panel-cta { opacity:.2; }
+    .split:has(.panel-right:hover) .panel-left  .panel-cta { opacity:.5; }
+    .panel-cta svg { flex-shrink:0; transition:transform .3s cubic-bezier(.16,1,.3,1); }
+    .panel:hover .panel-cta svg { transform:translateX(4px); }
+
+    /* ── DIVIDER ── */
+    .divider {
+      position:absolute; top:0; bottom:0; left:50%; width:1px; z-index:20;
+      display:flex; align-items:center; justify-content:center;
+      pointer-events:none;
+      transition:left .75s cubic-bezier(.16,1,.3,1);
+    }
+    .split:has(.panel-left:hover)  .divider { left:68%; }
+    .split:has(.panel-right:hover) .divider { left:32%; }
+
+    .div-line {
+      position:absolute; top:0; bottom:0; left:0; width:1px;
+      background:linear-gradient(to bottom,
+        transparent 0%, rgba(255,88,69,.2) 20%,
+        rgba(255,88,69,.5) 50%,
+        rgba(255,88,69,.2) 80%, transparent 100%);
+      transform-origin:top center;
+      animation:lineGrow 1s cubic-bezier(.16,1,.3,1) .4s both;
+    }
+    @keyframes lineGrow { from { transform:scaleY(0); } to { transform:scaleY(1); } }
+
+    .div-mark {
+      position:relative; z-index:1;
+      width:8px; height:8px; border-radius:50%;
+      border:1px solid rgba(255,88,69,.55);
+      background:rgba(255,88,69,.15);
+      animation:markIn .5s cubic-bezier(.16,1,.3,1) 1.3s both,
+                glow 3s ease-in-out 1.8s infinite;
+    }
+    @keyframes markIn { from { transform:scale(0); opacity:0; } to { transform:scale(1); opacity:1; } }
+    @keyframes glow {
+      0%,100% { box-shadow:0 0 6px rgba(255,88,69,.2);  border-color:rgba(255,88,69,.4); }
+      50%      { box-shadow:0 0 18px rgba(255,88,69,.55); border-color:rgba(255,88,69,.8); }
+    }
+
+    /* ── BOTTOM BAR ── */
+    .bottom {
+      position:fixed; bottom:0; left:0; right:0; z-index:40;
+      padding:22px 44px;
+      display:flex; align-items:center; justify-content:space-between;
+      pointer-events:none;
+      animation:fadeIn .8s ease 1.4s both;
+    }
+    .bottom-copy { font-size:10px; letter-spacing:.08em; color:rgba(255,255,255,.15); }
+    .bottom-links { display:flex; gap:24px; pointer-events:all; }
+    .bottom-links a {
+      font-size:10px; letter-spacing:.08em;
+      color:rgba(255,255,255,.15); transition:color .25s;
+    }
+    .bottom-links a:hover { color:rgba(255,255,255,.5); }
+
+    /* ── MOBILE ── */
+    @media (max-width:700px) {
+      html, body { overflow:auto; }
+      .split { flex-direction:column; height:auto; min-height:100svh; }
+      .panel { flex:none !important; height:50svh; }
+      .panel-inner { padding:0 28px 36px; }
+      .h-line span, .h-line em { font-size:clamp(36px,9vw,54px); }
+      .panel-p { font-size:13px; max-width:100%; margin-bottom:28px; }
+      .panel-right .panel-p,
+      .panel-right .h-line span,
+      .panel-right .h-line em { color:rgba(255,255,255,.55) !important; }
+      .panel-left::after { display:none; }
+      .divider {
+        top:50%; left:0 !important; right:0; bottom:auto;
+        width:100%; height:1px; flex-direction:row; transition:none;
+      }
+      .div-line {
+        inset:0; width:100%; height:1px;
+        background:linear-gradient(to right, transparent, rgba(255,88,69,.35) 40%, rgba(255,88,69,.35) 60%, transparent);
+        transform:none; animation:none;
+      }
+      .logotype { top:20px; left:24px; }
+      .logotype img { height:28px; }
+      .bottom { padding:14px 24px; }
+      .split:has(.panel-left:hover)  .panel-right .h-line span,
+      .split:has(.panel-left:hover)  .panel-right .h-line em,
+      .split:has(.panel-right:hover) .panel-left  .h-line span,
+      .split:has(.panel-right:hover) .panel-left  .h-line em { color:inherit; }
+    }
+
+    @media (hover:none) {
+      .panel-right .panel-p     { color:rgba(255,255,255,.5); }
+      .panel-right .h-line span { color:rgba(255,255,255,.7); }
+      .panel-right .h-line em   { color:rgba(255,255,255,.5); }
+      .panel-right .panel-cta   { color:rgba(255,255,255,.6); border-color:rgba(255,255,255,.3); }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="veil"></div>
+  <div id="cur-dot"></div>
+  <div id="cur-ring"></div>
+
+  <div class="logotype" aria-hidden="true">
+    <img src="images/logo.png" alt="Finch Talent Solutions" />
+  </div>
+
+  <!-- Fullscreen video background -->
+  <div id="bg-wrap" aria-hidden="true">
+    <div id="bg-photo"></div>
+    <div id="bg-vid">
+      <video autoplay loop muted playsinline preload="auto">
+        <source src="videos/hero-careers.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </div>
+
+  <!-- Split panels sit on top of the video -->
+  <div class="split">
+
+    <!-- LEFT — employers -->
+    <a href="hire.html" class="panel panel-left" id="pL">
+      <div class="panel-ov"></div>
+      <div class="panel-light"></div>
+      <div class="panel-sheen"></div>
+      <div class="panel-inner">
+        <div class="panel-num">01 &nbsp;/&nbsp; Employers</div>
+        <div class="panel-h">
+          <div class="h-line"><span>Looking</span></div>
+          <div class="h-line"><em>to hire.</em></div>
+        </div>
+        <p class="panel-p">Specialist recruitment for FM, building services, and fire &amp; security. Quality shortlists, honest advice, and a direct line to the person doing your search.</p>
+        <div class="panel-cta">
+          Find out how we work
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </a>
+
+    <!-- DIVIDER -->
+    <div class="divider" aria-hidden="true">
+      <div class="div-line"></div>
+      <div class="div-mark"></div>
+    </div>
+
+    <!-- RIGHT — candidates -->
+    <a href="candidates.html" class="panel panel-right" id="pR">
+      <div class="panel-ov"></div>
+      <div class="panel-light"></div>
+      <div class="panel-sheen"></div>
+      <div class="panel-inner">
+        <div class="panel-num">02 &nbsp;/&nbsp; Candidates</div>
+        <div class="panel-h">
+          <div class="h-line"><span>Looking</span></div>
+          <div class="h-line"><em>for a role.</em></div>
+        </div>
+        <p class="panel-p">Your next move in FM, building services, or fire &amp; security — handled properly. Real advice, honest market knowledge, no call centre.</p>
+        <div class="panel-cta">
+          See how we help candidates
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <div class="bottom">
+    <span class="bottom-copy">© 2026 Finch Talent Solutions</span>
+    <div class="bottom-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+  </div>
+
+  <script src="effects.js" defer></script>
+  <script src="chatbot.js" defer></script>
+  <script>
+  (function () {
+    'use strict';
+
+    const hasMouse = window.matchMedia('(hover:hover)').matches;
+
+    /* ── Cursor ── */
+    if (hasMouse) {
+      const dot  = document.getElementById('cur-dot');
+      const ring = document.getElementById('cur-ring');
+      let mx=0, my=0, rx=0, ry=0, live=false;
+
+      document.addEventListener('mousemove', e => {
+        mx=e.clientX; my=e.clientY;
+        dot.style.left=mx+'px'; dot.style.top=my+'px';
+        if (!live) { document.body.classList.add('cursor-on'); live=true; }
+      }, { passive:true });
+
+      (function loop(){
+        rx+=(mx-rx)*.1; ry+=(my-ry)*.1;
+        ring.style.left=rx+'px'; ring.style.top=ry+'px';
+        requestAnimationFrame(loop);
+      })();
+
+      document.querySelectorAll('.panel').forEach(p => {
+        p.addEventListener('mouseenter', () => document.body.classList.add('cursor-exp'));
+        p.addEventListener('mouseleave', () => document.body.classList.remove('cursor-exp'));
+      });
+    }
+
+    /* ── Panel cursor spotlight ── */
+    if (hasMouse) {
+      [document.getElementById('pL'), document.getElementById('pR')].forEach(panel => {
+        if (!panel) return;
+        panel.addEventListener('mousemove', e => {
+          const r = panel.getBoundingClientRect();
+          panel.style.setProperty('--mx', ((e.clientX - r.left) / r.width  * 100) + '%');
+          panel.style.setProperty('--my', ((e.clientY - r.top)  / r.height * 100) + '%');
+        }, { passive:true });
+      });
+    }
+
+    /* ── Video fade-in over static photo ── */
+    const bgVid   = document.getElementById('bg-vid');
+    const bgPhoto = document.getElementById('bg-photo');
+    if (bgVid && bgPhoto) {
+      const video = bgVid.querySelector('video');
+      const reveal = () => {
+        bgVid.style.opacity   = '1';
+        bgPhoto.style.opacity = '0';
+      };
+      if (video) {
+        if (video.readyState >= 3) reveal();
+        else video.addEventListener('canplay', reveal, { once:true });
+      }
+    }
+
+  })();
+  </script>
+</body>
+</html>

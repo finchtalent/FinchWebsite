@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fire &amp; Security Salary Survey 2026 — UK Engineer Salaries | Finch Talent Solutions</title>
+  <meta name="description" content="What are fire and security engineers really earning in 2026? Salary benchmarks by role, level and region — from a recruiter who places these people every week." />
+  <meta name="keywords" content="fire and security salary 2026, fire alarm engineer salary UK, security engineer pay, CCTV engineer salary, built environment salaries UK" />
+  <meta name="author" content="Jack Finch — Finch Talent Solutions" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://finchtalent.com/fire-security-salary-survey-2026.html" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <meta property="og:title" content="Fire &amp; Security Salary Survey 2026 — What Are Engineers Really Earning?" />
+  <meta property="og:description" content="Salary benchmarks for every fire and security role — with regional breakdowns. From a recruiter who places these roles every week." />
+  <meta property="og:url" content="https://finchtalent.com/fire-security-salary-survey-2026.html" />
+  <meta property="og:type" content="article" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg:        #080808;
+      --bg-2:      #0e0e0e;
+      --bg-3:      #161616;
+      --card:      #111111;
+      --red:       #ff5845;
+      --red-dim:   rgba(255,88,69,.09);
+      --red-glow:  0 0 60px rgba(255,88,69,.25);
+      --white:     #ffffff;
+      --gray:      #888;
+      --border:    rgba(255,255,255,.07);
+      --border-2:  rgba(255,255,255,.13);
+      --nav-h:     80px;
+    }
+
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background:var(--bg); color:var(--white); font-family:'Inter',sans-serif; line-height:1.6; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+    a { text-decoration:none; color:inherit; }
+    ul { list-style:none; }
+    img { display:block; max-width:100%; }
+    button { font-family:inherit; cursor:pointer; border:none; }
+
+    /* ── Noise texture ── */
+    body::before {
+      content:''; position:fixed; inset:0; z-index:-1;
+      background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+      pointer-events:none; opacity:.4;
+    }
+
+    /* ── Progress bar ── */
+    #progress-bar { position:fixed; top:0; left:0; height:2px; background:var(--red); width:0%; z-index:200; transition:width .1s linear; }
+
+    /* ── Custom cursor ── */
+    @media (hover:hover) and (pointer:fine) {
+      html { cursor:none; }
+      a, button, [onclick], label, select, input, textarea { cursor:none; }
+    }
+    #cursor-dot { position:fixed; z-index:99998; pointer-events:none; width:5px; height:5px; border-radius:50%; background:var(--red); top:0; left:0; transform:translate(-50%,-50%); will-change:transform; opacity:0; transition:opacity .3s, width .25s cubic-bezier(.16,1,.3,1), height .25s cubic-bezier(.16,1,.3,1); }
+    #cursor-dot.visible { opacity:1; }
+    #cursor-ring { position:fixed; z-index:99997; pointer-events:none; width:38px; height:38px; border-radius:50%; border:1.5px solid rgba(255,88,69,.45); top:0; left:0; transform:translate(-50%,-50%); will-change:transform; opacity:0; transition:opacity .3s, width .5s cubic-bezier(.16,1,.3,1), height .5s cubic-bezier(.16,1,.3,1), border-color .3s, background .3s; }
+    #cursor-ring.visible { opacity:1; }
+    #cursor-ring.hover { width:64px; height:64px; border-color:var(--red); background:rgba(255,88,69,.07); }
+    #cursor-ring.click { width:26px; height:26px; background:rgba(255,88,69,.22); }
+
+    /* ── Nav ── */
+    nav { position:fixed; top:0; left:0; right:0; z-index:100; height:var(--nav-h); transition:background .3s, box-shadow .3s, transform .3s; }
+    nav.scrolled { background:rgba(17,17,17,.96); backdrop-filter:blur(16px); box-shadow:0 1px 0 var(--border); }
+    nav.nav-hidden { transform:translateY(-100%); }
+    .nav-inner { display:flex; align-items:center; justify-content:space-between; height:100%; max-width:1200px; margin:0 auto; padding:0 32px; }
+    .logo img { height:44px; width:auto; }
+    .nav-links { display:flex; align-items:center; gap:36px; position:relative; }
+    .nav-links a { font-size:13px; font-weight:500; color:rgba(255,255,255,.6); letter-spacing:.02em; transition:color .2s; }
+    .nav-links a:hover { color:var(--white); }
+    .nav-cta { background:var(--red) !important; color:var(--white) !important; padding:10px 24px; border-radius:3px; font-weight:700 !important; font-size:13px !important; letter-spacing:.03em; transition:background .2s, transform .15s !important; }
+    .nav-cta:hover { background:#e04030 !important; transform:translateY(-1px); }
+    .nav-underline { position:absolute; bottom:-2px; height:1px; background:var(--red); opacity:0; pointer-events:none; transition:left .35s cubic-bezier(.16,1,.3,1), width .35s cubic-bezier(.16,1,.3,1), opacity .2s; }
+    /* ── Resources dropdown ── */
+    .nav-dropdown { position:relative; }
+    .nav-dropdown::after { content:''; position:absolute; bottom:-14px; left:0; right:0; height:14px; }
+    .nav-dropdown > a { display:flex; align-items:center; gap:5px; cursor:pointer; }
+    .nav-dropdown > a::after { content:''; width:5px; height:5px; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; transform:rotate(45deg) translateY(-1px); transition:transform .2s; flex-shrink:0; }
+    .nav-dropdown:hover > a::after { transform:rotate(-135deg) translateY(1px); }
+    .dropdown-menu { position:absolute; top:calc(100% + 14px); left:50%; transform:translateX(-50%) translateY(-6px); background:rgba(18,18,18,.97); backdrop-filter:blur(20px); border:1px solid rgba(255,255,255,.08); border-radius:6px; padding:6px 0; min-width:210px; opacity:0; pointer-events:none; transition:opacity .18s,transform .18s; box-shadow:0 12px 40px rgba(0,0,0,.6); z-index:300; list-style:none; }
+    .nav-dropdown:hover .dropdown-menu { opacity:1; pointer-events:all; transform:translateX(-50%) translateY(0); }
+    .dropdown-menu li { list-style:none; }
+    .dropdown-label { display:block; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.25); padding:10px 18px 4px; pointer-events:none; }
+    .dropdown-menu a { display:block; padding:8px 18px; font-size:12px !important; font-weight:500; color:rgba(255,255,255,.6) !important; white-space:nowrap; letter-spacing:.02em; transition:color .15s,background .15s; }
+    .dropdown-menu a:hover { color:var(--white) !important; background:rgba(255,255,255,.05); }
+    .hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:4px; }
+    .hamburger span { display:block; width:24px; height:2px; background:var(--white); transition:all .3s; }
+    .hamburger.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity:0; }
+    .hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+    .mobile-menu { display:none; position:fixed; top:var(--nav-h); left:0; right:0; background:#141414; border-bottom:1px solid var(--border); padding:20px 32px; flex-direction:column; gap:0; z-index:99; }
+    .mobile-menu.open { display:flex; }
+    .mobile-menu a { font-size:15px; font-weight:500; color:rgba(255,255,255,.7); padding:14px 0; border-bottom:1px solid var(--border); transition:color .2s; }
+    .mobile-menu a:last-child { border:none; }
+    .mobile-menu a:hover { color:var(--white); }
+    .mobile-menu .nav-cta { margin-top:12px; text-align:center; border-radius:3px; background:var(--red) !important; color:var(--white) !important; padding:14px 24px !important; }
+    @media(max-width:900px) { .nav-links { display:none; } .hamburger { display:flex; } .nav-inner { padding:0 20px; } :root { --nav-h:52px; } .logo img { height:32px; } }
+
+    /* ── Article Hero ── */
+    .article-hero {
+      position:relative; min-height:72vh; display:flex; align-items:center;
+      padding:calc(var(--nav-h) + 60px) 0 80px; overflow:hidden;
+    }
+    .hero-bg { position:absolute; inset:0; background:url('images/hero-bg.jpg') center/cover no-repeat; }
+    .hero-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(105deg, rgba(10,10,10,.95) 40%, rgba(10,10,10,.75) 100%); }
+    .hero-glow { position:absolute; top:-20%; right:-10%; width:600px; height:600px; border-radius:50%; background:radial-gradient(circle, rgba(255,88,69,.18) 0%, transparent 70%); animation:pulseGlow 6s ease-in-out infinite; pointer-events:none; }
+    @keyframes pulseGlow { 0%,100% { transform:scale(1); opacity:.6; } 50% { transform:scale(1.15); opacity:1; } }
+    .hero-grid { position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px); background-size:80px 80px; pointer-events:none; }
+    .hero-stripe { position:absolute; top:0; right:0; bottom:0; width:6px; background:var(--red); }
+    #heroCanvas { position:absolute; inset:0; z-index:1; pointer-events:none; width:100%; height:100%; opacity:.5; }
+    #hero-light { position:absolute; inset:0; z-index:3; pointer-events:none; background:radial-gradient(circle 600px at 50% 30%, rgba(255,88,69,.055), transparent 68%); mix-blend-mode:screen; transition:background .12s linear; }
+    .hero-content { position:relative; z-index:4; max-width:1200px; margin:0 auto; padding:0 32px; }
+    .article-tag { display:inline-flex; align-items:center; gap:10px; font-size:11px; font-weight:700; letter-spacing:.25em; text-transform:uppercase; color:var(--red); margin-bottom:20px; }
+    .article-tag::before { content:''; width:20px; height:2px; background:var(--red); }
+    .article-hero h1 { font-size:clamp(32px,5vw,60px); font-weight:800; letter-spacing:-.03em; line-height:1.05; margin-bottom:20px; max-width:820px; animation:fadeIn .8s .3s ease both; }
+    .hero-lead { font-size:17px; color:rgba(255,255,255,.6); max-width:600px; line-height:1.75; margin-bottom:36px; animation:fadeIn .8s .45s ease both; }
+    .hero-meta { display:flex; align-items:center; gap:20px; flex-wrap:wrap; animation:fadeIn .8s .55s ease both; }
+    .meta-author { display:flex; align-items:center; gap:12px; }
+    .meta-avatar { width:42px; height:42px; border-radius:50%; object-fit:cover; border:2px solid var(--red); }
+    .meta-name { font-size:14px; font-weight:600; }
+    .meta-role { font-size:12px; color:var(--gray); }
+    .meta-date { font-size:13px; color:var(--gray); }
+    @keyframes fadeIn { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+    @media(max-width:900px) { .article-hero { min-height:60vh; padding:calc(var(--nav-h) + 40px) 0 60px; } .hero-stripe { display:none; } #hero-light { display:none; } .hero-glow { display:none; } .hero-content { padding:0 20px; } }
+
+    /* ── Section / layout helpers ── */
+    .container { max-width:1200px; margin:0 auto; padding:0 32px; }
+    @media(max-width:640px) { .container { padding:0 18px; } }
+    .section-label { display:inline-flex; align-items:center; gap:12px; font-size:10.5px; font-weight:700; letter-spacing:.28em; text-transform:uppercase; color:var(--red); margin-bottom:20px; }
+    .section-label::before { content:''; width:24px; height:1px; background:var(--red); }
+    .section-heading { font-size:clamp(28px,3.5vw,44px); font-weight:800; letter-spacing:-.025em; line-height:1.08; margin-bottom:16px; }
+    .section-sub { font-size:16px; color:var(--gray); line-height:1.7; max-width:560px; }
+
+    /* ── Article layout ── */
+    .article-body { padding:80px 0 100px; }
+    .article-grid { display:grid; grid-template-columns:1fr 280px; gap:64px; align-items:start; }
+    @media(max-width:960px) { .article-grid { grid-template-columns:1fr; } .article-sidebar { display:none; } }
+
+    /* ── Prose ── */
+    .article-content h2 { font-size:22px; font-weight:700; letter-spacing:-.02em; margin:52px 0 14px; padding-top:52px; border-top:1px solid var(--border); }
+    .article-content h2:first-of-type { margin-top:0; padding-top:0; border-top:none; }
+    .article-content h3 { font-size:17px; font-weight:700; margin:28px 0 10px; }
+    .article-content p { font-size:16px; color:var(--gray); line-height:1.85; margin-bottom:16px; }
+    .article-content strong { color:var(--white); font-weight:600; }
+
+    /* ── Callout ── */
+    .callout { background:var(--red-dim); border-left:3px solid var(--red); border-radius:0 8px 8px 0; padding:20px 24px; margin:28px 0; }
+    .callout p { margin:0; color:rgba(255,255,255,.75); font-size:15px; }
+    .callout strong { color:var(--red); }
+
+    /* ── Stat cards ── */
+    .stats-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; margin:28px 0 36px; }
+    @media(max-width:640px) { .stats-grid { grid-template-columns:1fr; } }
+    .stat-card { background:var(--card); padding:28px 24px; border-top:2px solid transparent; transition:border-color .3s, background .3s; }
+    .stat-card:hover { border-color:var(--red); background:var(--bg-3); }
+    .stat-val { font-size:40px; font-weight:900; color:var(--red); line-height:1; margin-bottom:8px; letter-spacing:-.03em; }
+    .stat-lbl { font-size:13px; color:var(--gray); line-height:1.5; }
+    .stat-lbl strong { display:block; color:var(--white); font-weight:700; margin-bottom:2px; }
+
+    /* ── Salary table ── */
+    .salary-table { width:100%; border-collapse:collapse; margin:24px 0 32px; font-size:15px; border:1px solid var(--border); border-radius:8px; overflow:hidden; }
+    .salary-table thead { background:var(--bg-3); }
+    .salary-table th { padding:14px 16px; text-align:left; font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray); }
+    .salary-table td { padding:14px 16px; border-bottom:1px solid var(--border); color:var(--gray); }
+    .salary-table tr:last-child td { border-bottom:none; }
+    .salary-table tr:hover td { background:var(--bg-2); transition:background .15s; }
+    .salary-range { font-weight:700; color:var(--white); }
+    .salary-high { color:var(--red); font-weight:700; }
+
+    /* ── Gate ── */
+    .gated-content { position:relative; }
+    .gated-content.locked .gate-body { filter:blur(6px); pointer-events:none; user-select:none; max-height:340px; overflow:hidden; }
+    .gate-overlay { display:none; position:absolute; inset:0; background:linear-gradient(to bottom, transparent 0%, rgba(17,17,17,.7) 20%, rgba(17,17,17,.98) 45%); z-index:10; align-items:flex-end; justify-content:center; padding:0 20px 48px; }
+    .gated-content.locked .gate-overlay { display:flex; }
+    .gate-box { background:var(--card); border:1px solid var(--border-2); border-radius:12px; padding:44px; width:100%; max-width:580px; text-align:center; box-shadow:0 24px 64px rgba(0,0,0,.6); }
+    .gate-icon { font-size:32px; margin-bottom:16px; }
+    .gate-box h3 { font-size:24px; font-weight:800; letter-spacing:-.02em; margin-bottom:8px; }
+    .gate-box > p { font-size:15px; color:var(--gray); margin-bottom:28px; line-height:1.6; }
+    .gate-form { display:flex; flex-direction:column; gap:10px; text-align:left; }
+    .gate-row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    @media(max-width:560px) { .gate-row { grid-template-columns:1fr; } }
+    .gate-field { display:flex; flex-direction:column; gap:4px; }
+    .gate-field label { font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--gray); }
+    .gate-form input, .gate-form select { width:100%; background:var(--bg-3); border:1px solid var(--border-2); border-radius:3px; padding:13px 16px; font-family:inherit; font-size:14px; color:var(--white); outline:none; transition:border-color .2s, box-shadow .2s; }
+    .gate-form input::placeholder { color:rgba(255,255,255,.25); }
+    .gate-form input:focus, .gate-form select:focus { border-color:rgba(255,88,69,.6); box-shadow:0 0 0 3px rgba(255,88,69,.1); }
+    .gate-form input.invalid { border-color:#ff6b6b; }
+    .gate-form input.valid { border-color:#4ade80; }
+    .gate-error { font-size:11px; color:#ff6b6b; display:none; padding-left:2px; }
+    .gate-form button { width:100%; background:var(--red); color:#fff; border:none; border-radius:3px; padding:15px; font-family:inherit; font-size:15px; font-weight:700; letter-spacing:.04em; cursor:pointer; transition:background .2s, transform .15s, box-shadow .2s; display:flex; align-items:center; justify-content:center; gap:8px; margin-top:4px; }
+    .gate-form button:hover:not(:disabled) { background:#e04030; transform:translateY(-2px); box-shadow:0 8px 24px rgba(255,88,69,.3); }
+    .gate-form button:disabled { opacity:.5; cursor:not-allowed; transform:none; }
+    .gate-spinner { display:none; width:16px; height:16px; border:2px solid rgba(255,255,255,.3); border-top-color:#fff; border-radius:50%; animation:spin .7s linear infinite; }
+    @keyframes spin { to { transform:rotate(360deg); } }
+    .gate-privacy { font-size:12px; color:var(--gray); margin-top:12px; text-align:center; }
+    .gate-privacy a { color:var(--gray); text-decoration:underline; }
+
+    /* ── Download success ── */
+    .download-success { display:none; text-align:center; padding:10px 0; }
+    .download-success h3 { font-size:24px; font-weight:800; margin-bottom:10px; }
+    .download-success p { font-size:15px; color:var(--gray); margin-bottom:28px; line-height:1.7; }
+    .btn-pdf { display:inline-flex; align-items:center; gap:10px; padding:15px 36px; background:var(--red); color:#fff; border-radius:3px; font-size:15px; font-weight:700; letter-spacing:.04em; transition:background .2s, transform .15s, box-shadow .2s; }
+    .btn-pdf:hover { background:#e04030; transform:translateY(-2px); box-shadow:0 8px 24px rgba(255,88,69,.3); }
+
+    /* ── CTA block ── */
+    .cta-block { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:56px 40px; margin:60px 0 0; text-align:center; position:relative; overflow:hidden; }
+    .cta-block::before { content:''; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:500px; height:300px; background:radial-gradient(ellipse, rgba(255,88,69,.1) 0%, transparent 65%); }
+    .cta-block h3 { font-size:28px; font-weight:800; letter-spacing:-.025em; margin-bottom:12px; position:relative; }
+    .cta-block p { font-size:16px; color:var(--gray); margin-bottom:32px; position:relative; max-width:520px; margin-left:auto; margin-right:auto; }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:15px 34px; border-radius:3px; font-size:14px; font-weight:700; letter-spacing:.04em; transition:all .2s; }
+    .btn-red { background:var(--red); color:var(--white); }
+    .btn-red:hover { background:#e04030; transform:translateY(-2px); box-shadow:0 8px 24px rgba(255,88,69,.3); }
+
+    /* ── Sidebar ── */
+    .article-sidebar { position:sticky; top:calc(var(--nav-h) + 24px); }
+    .sidebar-card { background:var(--card); border:1px solid var(--border); border-radius:4px; padding:28px; margin-bottom:20px; }
+    .sidebar-card h4 { font-size:10px; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--gray); margin-bottom:20px; }
+    .toc-list { list-style:none; display:flex; flex-direction:column; gap:12px; }
+    .toc-list a { font-size:13px; color:rgba(255,255,255,.5); display:flex; gap:8px; align-items:center; transition:color .2s; }
+    .toc-list a:hover { color:var(--red); }
+    .toc-list a::before { content:'→'; color:var(--red); flex-shrink:0; font-size:11px; }
+    .sidebar-cta-card { background:var(--red); border-radius:4px; padding:28px; text-align:center; }
+    .sidebar-cta-card p { font-size:14px; color:rgba(255,255,255,.85); margin-bottom:18px; line-height:1.65; }
+    .sidebar-cta-card a { display:block; background:#fff; color:var(--red); padding:12px; border-radius:3px; font-size:14px; font-weight:700; transition:opacity .2s; }
+    .sidebar-cta-card a:hover { opacity:.9; }
+
+    /* ── Glassmorphism upgrade ── */
+    .stat-card, .sidebar-card, .sidebar-cta-card, .cta-block, .gate-box, .callout {
+      backdrop-filter: blur(12px) saturate(1.3);
+      -webkit-backdrop-filter: blur(12px) saturate(1.3);
+    }
+    /* h1 gradient text */
+    .article-hero h1 {
+      background: linear-gradient(160deg, #ffffff 30%, rgba(255,255,255,.55) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* ── Reveal animations ── */
+    .reveal { opacity:0; transform:translateY(28px) scale(.98); transition:opacity .9s ease, transform .9s cubic-bezier(.16,1,.3,1); }
+    .reveal.visible { opacity:1; transform:none; }
+    .reveal-left { opacity:0; transform:translateX(-32px); transition:opacity .7s ease, transform .7s ease; }
+    .reveal-left.visible { opacity:1; transform:none; }
+    .delay-1 { transition-delay:.1s; } .delay-2 { transition-delay:.2s; } .delay-3 { transition-delay:.3s; }
+
+    /* ── Word reveal ── */
+    .w-outer { display:inline-block; overflow:hidden; vertical-align:bottom; }
+    .w-inner { display:inline-block; transform:translateY(115%) rotate(3deg); transition:transform 1s cubic-bezier(.16,1,.3,1); }
+    .words-in .w-inner { transform:translateY(0) rotate(0deg); }
+
+    /* ── Touch ripple ── */
+    .ripple-host { position:relative; overflow:hidden; }
+    @keyframes rippleOut { from { transform:scale(0); opacity:.5; } to { transform:scale(5); opacity:0; } }
+    .ripple-circle { position:absolute; border-radius:50%; width:80px; height:80px; margin:-40px; background:rgba(255,88,69,.35); animation:rippleOut .65s linear forwards; pointer-events:none; z-index:99; }
+
+    /* ── Mobile sticky CTA ── */
+    .mobile-cta-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:89; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:rgba(15,15,15,.97); backdrop-filter:blur(16px); border-top:1px solid #282828; }
+    .mobile-cta-bar a { display:block; width:100%; background:var(--red); color:white; text-align:center; padding:14px; border-radius:4px; font-weight:700; font-size:15px; letter-spacing:.02em; }
+    @media(max-width:900px) { .mobile-cta-bar { display:block; } }
+
+    /* ── Footer ── */
+    footer { background:#0a0a0a; border-top:1px solid var(--border); }
+    .footer-main { max-width:1200px; margin:0 auto; padding:64px 32px 56px; display:grid; grid-template-columns:2fr 1fr 1fr 1.4fr; gap:48px; }
+    .footer-logo img { height:34px; width:auto; opacity:.85; }
+    .footer-tagline { font-size:13px; color:rgba(255,255,255,.4); line-height:1.7; margin-top:16px; max-width:260px; }
+    .footer-social { margin-top:24px; display:flex; gap:10px; }
+    .footer-social-btn { width:36px; height:36px; border-radius:4px; border:1px solid var(--border-2); background:transparent; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,.4); transition:all .2s; text-decoration:none; }
+    .footer-social-btn:hover { border-color:var(--red); color:var(--red); }
+    .footer-col-title { font-size:10px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:rgba(255,255,255,.3); margin-bottom:20px; }
+    .footer-col-links { list-style:none; display:flex; flex-direction:column; gap:11px; }
+    .footer-col-links a { font-size:13px; color:rgba(255,255,255,.5); transition:color .2s; }
+    .footer-col-links a:hover { color:var(--white); }
+    .footer-contact-item { margin-bottom:18px; }
+    .footer-contact-label { font-size:10px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:rgba(255,255,255,.3); margin-bottom:4px; }
+    .footer-contact-val { font-size:13px; font-weight:600; color:rgba(255,255,255,.7); }
+    .footer-contact-val a { color:inherit; transition:color .2s; }
+    .footer-contact-val a:hover { color:var(--white); }
+    .footer-bottom { border-top:1px solid var(--border); padding:20px 32px; max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    .footer-copy { font-size:11px; color:rgba(255,255,255,.25); }
+    .footer-bottom-links { display:flex; gap:24px; }
+    .footer-bottom-links a { font-size:11px; color:rgba(255,255,255,.25); transition:color .2s; }
+    .footer-bottom-links a:hover { color:rgba(255,255,255,.6); }
+    @media(max-width:900px) { .footer-main { grid-template-columns:1fr 1fr; gap:36px; padding:48px 20px 40px; } .footer-bottom { padding:18px 20px; } footer { padding-bottom:76px; } }
+    @media(max-width:540px) { .footer-main { grid-template-columns:1fr; } }
+
+    @media(prefers-reduced-motion:reduce) { *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; } }
+  </style>
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="progress-bar"></div>
+
+  <!-- Nav -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Finch Talent Solutions" /></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="hire.html">Employers</a></li>
+        <li><a href="candidates.html">Candidates</a></li>
+        <li><a href="careers.html" class="nav-live"><span class="nav-live-dot"></span>Live Jobs</a></li>
+        <li class="nav-dropdown">
+          <a>Resources</a>
+          <ul class="dropdown-menu">
+            <span class="dropdown-label">Guides</span>
+            <li><a href="fm-salary-guide-2026.html">FM Salary Guide 2026</a></li>
+            <li><a href="fire-security-salary-survey-2026.html" style="color:var(--white) !important;">Fire &amp; Security Survey 2026</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#contact" class="nav-cta">Get in Touch</a></li>
+        <div class="nav-underline" id="navUnderline"></div>
+      </ul>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="hire.html" onclick="closeMenu()">Employers</a>
+    <a href="candidates.html" onclick="closeMenu()">Candidates</a>
+    <a href="careers.html" onclick="closeMenu()">Live Jobs</a>
+    <a href="fm-salary-guide-2026.html" onclick="closeMenu()">FM Salary Guide 2026</a>
+    <a href="fire-security-salary-survey-2026.html" onclick="closeMenu()" style="color:var(--white);font-weight:700">Fire &amp; Security Survey 2026</a>
+    <a href="index.html#contact" onclick="closeMenu()" class="nav-cta">Get in Touch</a>
+  </div>
+
+  <!-- Hero -->
+  <div class="article-hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-stripe"></div>
+    <canvas id="heroCanvas"></canvas>
+    <div id="hero-light"></div>
+    <div class="hero-content">
+      <div class="article-tag">Salary Survey 2026</div>
+      <h1>Fire &amp; Security Salary Survey 2026 — What Are Engineers Really Earning?</h1>
+      <p class="hero-lead">I speak to fire and security engineers every week. Here's what the market is actually paying right now — by role, level, and region — so you can walk into your next conversation knowing exactly where you stand.</p>
+      <div class="hero-meta">
+        <div class="meta-author">
+          <img src="images/portrait.jpg" alt="Jack Finch" class="meta-avatar" />
+          <div>
+            <div class="meta-name">Jack Finch</div>
+            <div class="meta-role">Specialist Built Environment Recruiter</div>
+          </div>
+        </div>
+        <div class="meta-date">May 2026 &nbsp;·&nbsp; 8 min read</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article body -->
+  <div class="article-body">
+    <div class="container">
+      <div class="article-grid">
+
+        <!-- Main content -->
+        <article class="article-content">
+
+          <h2 id="intro">Why This Survey Exists</h2>
+          <p>The fire and security sector has a talent problem it can no longer ignore. Demand for qualified engineers is consistently outpacing supply — and the gap is widening. Growth in data centres, battery energy storage systems, rail, and critical infrastructure is drawing experienced engineers into project work, leaving the service and maintenance market increasingly stretched.</p>
+          <p>Meanwhile, a significant cohort of engineers who entered the industry in the 1990s and 2000s are approaching retirement. The pipeline coming through isn't big enough to replace them. The result is a market where candidates have real leverage — and where salary expectations are shifting faster than many employers have yet to acknowledge.</p>
+          <p>This survey compiles data from live placements, candidate registrations, and employer briefings gathered throughout 2025 and early 2026. It's designed to give both employers and candidates an honest, current picture of where salaries sit and where the market is heading.</p>
+
+          <div class="callout">
+            <p><strong>A note on ranges:</strong> Salaries vary based on sector, company size, geography, and package. The figures below represent base salary ranges for permanent roles in England. Van provision, on-call allowances, and overtime can add significantly to total earnings.</p>
+          </div>
+
+          <h2 id="findings">Key Findings at a Glance</h2>
+          <div class="stats-grid reveal">
+            <div class="stat-card">
+              <div class="stat-val">£52k</div>
+              <div class="stat-lbl"><strong>Senior multi-discipline</strong>Top of range for a senior multi-discipline engineer</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-val">25%</div>
+              <div class="stat-lbl"><strong>Commissioning premium</strong>Above installation peers at equivalent experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-val">£6k</div>
+              <div class="stat-lbl"><strong>On-call allowance</strong>Maximum being added to service packages in 2026</div>
+            </div>
+          </div>
+
+          <h2 id="commissioning">Why Commissioning Engineers Are in a Category of Their Own</h2>
+          <p>If there is one consistent theme in this year's data, it's the commissioning premium. Engineers with commissioning qualifications — particularly on Notifier, Advanced, Gent, or Hochiki panels — are commanding <strong>15–25% more</strong> than installation counterparts at equivalent experience levels. In some cases, more.</p>
+          <p>This isn't likely to resolve quickly. Commissioning experience takes years to develop and can't be fast-tracked. Employers hiring for these roles need to price accordingly, or accept that they will lose candidates at offer stage to competitors who have done their homework on market rates.</p>
+
+          <h2 id="service">Service vs. Installation — The Package Gap</h2>
+          <p>Base salaries between service and installation engineers at equivalent levels are relatively close — typically within £2,000–£4,000. The real difference is in the package. Service engineers increasingly expect a structured on-call allowance as standard, with the better employers offering between <strong>£3,000–£6,000 per year</strong> on top of base, plus call-out rates.</p>
+          <p>Employers who treat on-call as an afterthought are losing candidates to those who build it into the offer upfront. In a market where candidates are comparing multiple offers, clarity on total earnings is expected — not optional.</p>
+
+          <h2 id="multi">The Multi-Discipline Advantage</h2>
+          <p>Engineers competent across fire, intruder alarm, CCTV, and access control are consistently attracting a <strong>10–20% premium</strong> above single-discipline peers. With businesses consolidating their supply chains and reducing the number of contractors they use, the ability to cover multiple disciplines from a single engineer is genuinely valuable — and the market is reflecting that.</p>
+
+          <h2 id="management">Where Management Salaries Are Heading</h2>
+          <p>Service managers and operations managers are seeing particularly strong upward movement, driven by the complexity of portfolios they're expected to manage and the increasing difficulty of finding capable candidates to step up. Project managers with data centre or CNI experience are similarly well-positioned, with base salaries ranging from <strong>£45,000 to £60,000</strong> before any bonus.</p>
+
+          <!-- GATED CONTENT -->
+          <div class="gated-content locked" id="gatedContent">
+            <div class="gate-body">
+              <h2 id="tables">Full Salary Tables</h2>
+              <p>Complete salary tables across installation, service &amp; maintenance, management, and commercial roles — with regional breakdowns and package benchmarks.</p>
+
+              <table class="salary-table">
+                <thead>
+                  <tr><th>Role</th><th>Level</th><th>Salary Range</th><th>Package</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Fire Alarm Engineer</td><td>Junior (0–2 yrs)</td><td class="salary-range">£24,000 – £30,000</td><td>Van + tools</td></tr>
+                  <tr><td>Fire Alarm Engineer</td><td>Mid (2–5 yrs)</td><td class="salary-range">£30,000 – £38,000</td><td>Van + overtime</td></tr>
+                  <tr><td>Fire Alarm Commissioning</td><td>Senior (5+ yrs)</td><td class="salary-high">£42,000 – £52,000</td><td>Van + bonus</td></tr>
+                  <tr><td>Security Systems Engineer</td><td>Mid (2–5 yrs)</td><td class="salary-range">£30,000 – £38,000</td><td>Van + on-call</td></tr>
+                  <tr><td>Multi-Discipline Engineer</td><td>Senior (5+ yrs)</td><td class="salary-high">£40,000 – £52,000</td><td>Van + OT + on-call</td></tr>
+                </tbody>
+              </table>
+
+              <p>Download the full report to unlock all roles, all regions, benefits benchmarks, and the 2026 market outlook.</p>
+            </div>
+
+            <div class="gate-overlay">
+              <!-- Gate form -->
+              <div class="gate-box" id="gateBox">
+                <div class="gate-icon">📋</div>
+                <h3>Download the Full Report</h3>
+                <p>Complete salary tables, regional pay variations, and package benchmarks — free to download.</p>
+                <form class="gate-form" id="gateForm" novalidate>
+                  <div class="gate-row">
+                    <div class="gate-field">
+                      <label for="gateName">Full Name *</label>
+                      <input type="text" id="gateName" name="name" placeholder="Jack Finch" required />
+                    </div>
+                    <div class="gate-field">
+                      <label for="gateEmail">Work Email *</label>
+                      <input type="email" id="gateEmail" name="email" placeholder="jack@company.com" required />
+                      <span class="gate-error" id="emailError">Please enter a valid work email address.</span>
+                    </div>
+                  </div>
+                  <div class="gate-row">
+                    <div class="gate-field">
+                      <label for="gatePhone">Phone Number *</label>
+                      <input type="tel" id="gatePhone" name="phone" placeholder="07877 991726" required />
+                      <span class="gate-error" id="phoneError">Please enter a valid UK phone number.</span>
+                    </div>
+                    <div class="gate-field">
+                      <label for="gateLocation">Location *</label>
+                      <input type="text" id="gateLocation" name="location" placeholder="Sheffield" required />
+                    </div>
+                  </div>
+                  <div class="gate-field">
+                    <label for="gateRole">I am a… *</label>
+                    <select id="gateRole" name="role" required>
+                      <option value="" disabled selected>Select one</option>
+                      <option>Fire &amp; Security Engineer</option>
+                      <option>Hiring Manager / Employer</option>
+                      <option>Service / Operations Manager</option>
+                      <option>Project Manager</option>
+                      <option>Sales / Commercial</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
+                  <input type="hidden" name="source" value="Fire &amp; Security Salary Survey 2026" />
+                  <button type="submit" id="gateBtn" disabled>
+                    <span id="gateBtnText">Download the Free Report →</span>
+                    <span class="gate-spinner" id="gateSpinner"></span>
+                  </button>
+                </form>
+                <p class="gate-privacy">No spam. Your details are used only to send you relevant opportunities from Finch Talent Solutions. <a href="privacy.html">Privacy Policy</a>.</p>
+              </div>
+
+              <!-- Success -->
+              <div class="gate-box download-success" id="successBox">
+                <div class="gate-icon">✅</div>
+                <h3>You're all set.</h3>
+                <p>Your copy of the Fire &amp; Security Salary Survey 2026 is ready. Click below to download.</p>
+                <a href="fire-security-salary-survey-2026.pdf" download class="btn-pdf">↓ &nbsp;Download PDF Report</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-block reveal">
+            <h3 class="section-heading">Not sure where you sit in the market?</h3>
+            <p>Whether you're a candidate considering a move or an employer trying to attract the right people, I'll give you a straight answer — no obligation.</p>
+            <a href="index.html#contact" class="btn btn-red ripple-host">Talk to Jack &nbsp;→</a>
+          </div>
+
+        </article>
+
+        <!-- Sidebar -->
+        <aside class="article-sidebar">
+          <div class="sidebar-card reveal">
+            <h4>In This Survey</h4>
+            <ul class="toc-list">
+              <li><a href="#intro">Why This Survey Exists</a></li>
+              <li><a href="#findings">Key Findings</a></li>
+              <li><a href="#commissioning">Commissioning Premium</a></li>
+              <li><a href="#service">Service vs. Installation</a></li>
+              <li><a href="#multi">Multi-Discipline Advantage</a></li>
+              <li><a href="#management">Management Salaries</a></li>
+              <li><a href="#tables">Full Report Download</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-cta-card reveal delay-1">
+            <p>Want to know what you should actually be earning in fire &amp; security? I'll tell you straight.</p>
+            <a href="index.html#contact">Talk to Jack</a>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <div class="footer-logo"><img src="images/logo.png" alt="Finch Talent Solutions" /></div>
+        <p class="footer-tagline">Specialist recruitment for FM, Building Services, Fire &amp; Security, and the wider built environment. Based in the UK. Working worldwide.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com/in/finchtalent" target="_blank" rel="noopener" class="footer-social-btn" title="LinkedIn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="mailto:jack@finchtalent.com" class="footer-social-btn" title="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <ul class="footer-col-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#sectors">Sectors</a></li>
+          <li><a href="index.html#why">Why Finch</a></li>
+          <li><a href="careers.html">Live Roles</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-col-links">
+          <li><a href="index.html#services">Contingent Recruitment</a></li>
+          <li><a href="index.html#services">Retained Search</a></li>
+          <li><a href="index.html#services">Embedded Recruitment</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Get in Touch</div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-label">Email</div>
+          <div class="footer-contact-val"><a href="mailto:jack@finchtalent.com">jack@finchtalent.com</a></div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-label">Phone</div>
+          <div class="footer-contact-val"><a href="tel:07877991726">07877 991726</a></div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-label">Location</div>
+          <div class="footer-contact-val">UK Based &nbsp;·&nbsp; Worldwide</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 Finch Talent Solutions Ltd. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta-bar">
+    <a href="index.html#contact">Get in Touch &nbsp;→</a>
+  </div>
+
+  <script>
+    /* ── Mobile menu ── */
+    function toggleMenu() {
+      document.getElementById('hamburger').classList.toggle('open');
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+    function closeMenu() {
+      document.getElementById('hamburger').classList.remove('open');
+      document.getElementById('mobileMenu').classList.remove('open');
+    }
+    document.addEventListener('click', e => {
+      if (!document.getElementById('navbar').contains(e.target) &&
+          !document.getElementById('mobileMenu').contains(e.target)) closeMenu();
+    });
+
+    /* ── Nav scroll + hide on mobile ── */
+    const nav = document.getElementById('navbar');
+    let lastY = 0;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      nav.classList.toggle('scrolled', y > 40);
+      if (window.innerWidth <= 900) {
+        nav.classList.toggle('nav-hidden', y > lastY && y > 80);
+      }
+      lastY = y;
+      document.getElementById('progress-bar').style.width =
+        (document.documentElement.scrollTop / (document.documentElement.scrollHeight - document.documentElement.clientHeight) * 100) + '%';
+    }, { passive:true });
+
+    /* ── Scroll reveal ── */
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold:0.1, rootMargin:'0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal, .reveal-left').forEach(el => revealObs.observe(el));
+
+    /* ── Page intro ── */
+    (function() {
+      const intro = document.getElementById('page-intro');
+      if (sessionStorage.getItem('introSeen')) { intro.style.display='none'; return; }
+      setTimeout(() => {
+        intro.classList.add('done');
+        sessionStorage.setItem('introSeen','1');
+        setTimeout(() => intro.remove(), 1000);
+      }, 1600);
+    })();
+
+    const isDesktop = window.innerWidth > 900;
+
+    /* ── Custom cursor ── */
+    (function() {
+      if (!isDesktop) return;
+      const dot = document.getElementById('cursor-dot');
+      const ring = document.getElementById('cursor-ring');
+      let dx=0,dy=0,rx=0,ry=0,visible=false;
+      document.addEventListener('mousemove', e => {
+        dx=e.clientX; dy=e.clientY;
+        dot.style.transform = `translate(${dx}px,${dy}px) translate(-50%,-50%)`;
+        if (!visible) { dot.classList.add('visible'); ring.classList.add('visible'); visible=true; }
+      }, { passive:true });
+      (function trackRing() {
+        rx += (dx-rx) * 0.1; ry += (dy-ry) * 0.1;
+        ring.style.transform = `translate(${rx}px,${ry}px) translate(-50%,-50%)`;
+        requestAnimationFrame(trackRing);
+      })();
+      document.addEventListener('mousedown', () => { ring.classList.add('click'); });
+      document.addEventListener('mouseup',   () => { ring.classList.remove('click'); });
+      document.addEventListener('mouseleave',() => { dot.classList.remove('visible'); ring.classList.remove('visible'); visible=false; });
+      document.addEventListener('mouseenter',() => { dot.classList.add('visible'); ring.classList.add('visible'); visible=true; });
+      document.querySelectorAll('a, button, .stat-card, input, select').forEach(el => {
+        el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+        el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+      });
+    })();
+
+    /* ── Magnetic buttons ── */
+    (function() {
+      if (!isDesktop) return;
+      document.querySelectorAll('.btn-red, .gate-form button').forEach(btn => {
+        btn.addEventListener('mousemove', e => {
+          const r = btn.getBoundingClientRect();
+          btn.style.transform = `translate(${(e.clientX-r.left-r.width/2)*.28}px,${(e.clientY-r.top-r.height/2)*.42}px)`;
+        });
+        btn.addEventListener('mouseleave', () => {
+          btn.style.transition = 'transform .55s cubic-bezier(.34,1.56,.64,1), background .2s, box-shadow .2s';
+          btn.style.transform = '';
+        });
+      });
+    })();
+
+    /* ── Word-by-word heading reveal ── */
+    (function() {
+      if (!isDesktop) return;
+      document.querySelectorAll('.section-heading').forEach(h => {
+        if (h.querySelector('span,em,a')) return;
+        h.innerHTML = h.textContent.trim().split(/\s+/).map((w,i) =>
+          `<span class="w-outer"><span class="w-inner" style="transition-delay:${i*.07}s">${w}</span></span>`
+        ).join(' ');
+        h.classList.add('word-split');
+      });
+      const wObs = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('words-in'); wObs.unobserve(e.target); } });
+      }, { threshold:.25 });
+      document.querySelectorAll('.word-split').forEach(h => wObs.observe(h));
+    })();
+
+    /* ── Nav sliding underline ── */
+    (function() {
+      if (!isDesktop) return;
+      const ul = document.getElementById('navLinks');
+      const line = document.getElementById('navUnderline');
+      if (!ul || !line) return;
+      ul.querySelectorAll('a:not(.nav-cta)').forEach(a => {
+        a.addEventListener('mouseenter', () => {
+          const ulR = ul.getBoundingClientRect(), aR = a.getBoundingClientRect();
+          line.style.left = (aR.left - ulR.left) + 'px';
+          line.style.width = aR.width + 'px';
+          line.style.opacity = '1';
+        });
+      });
+      ul.addEventListener('mouseleave', () => { line.style.opacity = '0'; });
+    })();
+
+    /* ── Touch ripple ── */
+    function addRipple(el, e) {
+      const r = el.getBoundingClientRect();
+      const x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
+      const y = (e.touches ? e.touches[0].clientY : e.clientY) - r.top;
+      const c = document.createElement('div');
+      c.className = 'ripple-circle';
+      c.style.left = x + 'px'; c.style.top = y + 'px';
+      el.appendChild(c); setTimeout(() => c.remove(), 700);
+    }
+    document.querySelectorAll('.btn, .mobile-cta-bar a').forEach(el => {
+      el.classList.add('ripple-host');
+      el.addEventListener('touchstart', e => addRipple(el, e), { passive:true });
+    });
+
+    /* ── Particle canvas (hero) ── */
+    (function() {
+      const canvas = document.getElementById('heroCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let W, H, particles = [];
+      const mouse = { x:-9999, y:-9999 };
+      const IS_MOB = window.innerWidth <= 900;
+      const COUNT = IS_MOB ? 32 : 80;
+      const LINK_D = IS_MOB ? 80 : 140;
+      const MOUSE_D = 160;
+      function resize() { W = canvas.width = canvas.offsetWidth; H = canvas.height = canvas.offsetHeight; }
+      function Particle() {
+        this.x = Math.random()*W; this.y = Math.random()*H;
+        this.vx = (Math.random()-.5)*.38; this.vy = (Math.random()-.5)*.38;
+        this.r = Math.random()*1.4+.4; this.isRed = Math.random()<.13;
+        this.alpha = Math.random()*.45+.18;
+      }
+      Particle.prototype.update = function() {
+        const dx=this.x-mouse.x, dy=this.y-mouse.y, d=Math.sqrt(dx*dx+dy*dy);
+        if (d < MOUSE_D && d > .5) { const f=(MOUSE_D-d)/MOUSE_D*.018; this.vx+=(dx/d)*f; this.vy+=(dy/d)*f; }
+        this.vx*=.988; this.vy*=.988; this.x+=this.vx; this.y+=this.vy;
+        if (this.x<-10) this.x=W+10; if (this.x>W+10) this.x=-10;
+        if (this.y<-10) this.y=H+10; if (this.y>H+10) this.y=-10;
+      };
+      Particle.prototype.draw = function() {
+        ctx.beginPath(); ctx.arc(this.x,this.y,this.r,0,Math.PI*2);
+        ctx.fillStyle = this.isRed ? `rgba(255,88,69,${this.alpha})` : `rgba(255,255,255,${this.alpha*.65})`;
+        ctx.fill();
+      };
+      function init() { resize(); particles=[]; for(let i=0;i<COUNT;i++) particles.push(new Particle()); }
+      function drawLinks() {
+        for(let i=0;i<particles.length;i++) for(let j=i+1;j<particles.length;j++) {
+          const dx=particles[i].x-particles[j].x, dy=particles[i].y-particles[j].y, d=Math.sqrt(dx*dx+dy*dy);
+          if(d<LINK_D) { ctx.beginPath(); ctx.moveTo(particles[i].x,particles[i].y); ctx.lineTo(particles[j].x,particles[j].y); ctx.strokeStyle=`rgba(255,255,255,${(1-d/LINK_D)*.2})`; ctx.lineWidth=.65; ctx.stroke(); }
+        }
+      }
+      function loop() { ctx.clearRect(0,0,W,H); particles.forEach(p=>p.update()); drawLinks(); particles.forEach(p=>p.draw()); requestAnimationFrame(loop); }
+      document.addEventListener('mousemove', e => { const r=canvas.getBoundingClientRect(); mouse.x=e.clientX-r.left; mouse.y=e.clientY-r.top; }, { passive:true });
+      document.addEventListener('mouseleave', () => { mouse.x=-9999; mouse.y=-9999; });
+      let rto; window.addEventListener('resize', () => { clearTimeout(rto); rto=setTimeout(init,200); }, { passive:true });
+      init(); loop();
+    })();
+
+    /* ── Hero mouse parallax ── */
+    (function() {
+      if (!isDesktop) return;
+      const hero = document.querySelector('.article-hero');
+      const glow = document.querySelector('.hero-glow');
+      const grid = document.querySelector('.hero-grid');
+      const heroLight = document.getElementById('hero-light');
+      if (!hero) return;
+      let tx=0,ty=0,cx=0,cy=0;
+      hero.addEventListener('mousemove', e => {
+        const r = hero.getBoundingClientRect();
+        const px = ((e.clientX-r.left)/r.width*100).toFixed(1);
+        const py = ((e.clientY-r.top)/r.height*100).toFixed(1);
+        tx=(e.clientX-r.left-r.width/2)*-1; ty=(e.clientY-r.top-r.height/2)*-1;
+        if (heroLight) heroLight.style.background = `radial-gradient(circle 620px at ${px}% ${py}%, rgba(255,88,69,.07), transparent 68%)`;
+      }, { passive:true });
+      hero.addEventListener('mouseleave', () => {
+        tx=0; ty=0;
+        if (heroLight) heroLight.style.background = 'radial-gradient(circle 600px at 50% 30%, rgba(255,88,69,.055), transparent 68%)';
+      });
+      (function anim() {
+        cx+=(tx-cx)*.06; cy+=(ty-cy)*.06;
+        if(glow) glow.style.transform=`translate(${cx*.022}px,${cy*.022}px)`;
+        if(grid) grid.style.transform=`translate(${cx*.006}px,${cy*.006}px)`;
+        requestAnimationFrame(anim);
+      })();
+    })();
+
+    /* ── Gate validation & submission ── */
+    const BLOCKED = ['mailinator.com','guerrillamail.com','throwaway.email','temp-mail.org','fakeinbox.com','yopmail.com','sharklasers.com','trashmail.com','10minutemail.com','maildrop.cc','dispostable.com','tempmail.com','getnada.com','spam4.me'];
+    function isValidEmail(e) {
+      const re = /^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$/;
+      if (!re.test(e)) return false;
+      const [local, domain] = e.split('@');
+      if (!local || local.length < 1) return false;
+      const parts = domain.split('.');
+      if (parts.length < 2 || parts[parts.length-1].length < 2) return false;
+      if (BLOCKED.includes(domain.toLowerCase())) return false;
+      return true;
+    }
+    function isValidPhone(p) {
+      return /^(\+?44|0)[1-9]\d{8,9}$/.test(p.replace(/[\s\-\(\)\.]/g,''));
+    }
+    const nameI = document.getElementById('gateName');
+    const emailI = document.getElementById('gateEmail');
+    const phoneI = document.getElementById('gatePhone');
+    const locI = document.getElementById('gateLocation');
+    const roleI = document.getElementById('gateRole');
+    const gateBtn = document.getElementById('gateBtn');
+    function checkReady() {
+      gateBtn.disabled = !(nameI.value.trim().length>=2 && isValidEmail(emailI.value.trim()) && isValidPhone(phoneI.value.trim()) && locI.value.trim().length>=2 && roleI.value!=='');
+    }
+    emailI.addEventListener('blur', () => { const ok=isValidEmail(emailI.value.trim()); emailI.classList.toggle('invalid',!ok); emailI.classList.toggle('valid',ok); document.getElementById('emailError').style.display=ok?'none':'block'; checkReady(); });
+    emailI.addEventListener('input', () => { if(emailI.classList.contains('invalid')&&isValidEmail(emailI.value.trim())){ emailI.classList.replace('invalid','valid'); document.getElementById('emailError').style.display='none'; } checkReady(); });
+    phoneI.addEventListener('blur', () => { const ok=isValidPhone(phoneI.value.trim()); phoneI.classList.toggle('invalid',!ok); phoneI.classList.toggle('valid',ok); document.getElementById('phoneError').style.display=ok?'none':'block'; checkReady(); });
+    phoneI.addEventListener('input', () => { if(phoneI.classList.contains('invalid')&&isValidPhone(phoneI.value.trim())){ phoneI.classList.replace('invalid','valid'); document.getElementById('phoneError').style.display='none'; } checkReady(); });
+    [nameI,locI,roleI].forEach(el=>el.addEventListener('input',checkReady));
+
+    if (sessionStorage.getItem('fs-survey-unlocked')) showSuccess();
+
+    document.getElementById('gateForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      if (!isValidEmail(emailI.value.trim())) { emailI.classList.add('invalid'); document.getElementById('emailError').style.display='block'; return; }
+      const btnText = document.getElementById('gateBtnText');
+      const spinner = document.getElementById('gateSpinner');
+      btnText.textContent = 'Sending…'; spinner.style.display='block'; gateBtn.disabled=true;
+      try {
+        const res = await fetch('https://formspree.io/f/xnjwwawv', { method:'POST', headers:{'Accept':'application/json'}, body:new FormData(this) });
+        if (res.ok) { sessionStorage.setItem('fs-survey-unlocked','1'); showSuccess(); }
+        else throw new Error();
+      } catch { btnText.textContent='Download the Free Report →'; spinner.style.display='none'; gateBtn.disabled=false; }
+    });
+
+    function showSuccess() {
+      document.getElementById('gatedContent').classList.remove('locked');
+      document.getElementById('gateBox').style.display='none';
+      const sb = document.getElementById('successBox');
+      sb.style.display='block';
+      sb.scrollIntoView({ behavior:'smooth', block:'center' });
+    }
+  </script>
+  <script src="animations.js" defer></script>
+  <script src="effects.js" defer></script>
+  <script src="chatbot.js" defer></script>
+</body>
+</html>

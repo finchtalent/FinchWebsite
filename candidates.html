@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Your Next Role | Finch Talent Solutions</title>
+  <meta name="description" content="Specialist recruitment for FM, building services, and fire & security professionals. Confidential, honest, and handled by someone who actually knows your sector." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://finchtalent.com/candidates.html" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="images/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Find Your Next Role | Finch Talent Solutions" />
+  <meta property="og:description" content="Specialist recruitment for FM, building services, and fire & security professionals. Confidential search, honest advice, real market insight." />
+  <meta property="og:url" content="https://finchtalent.com/candidates.html" />
+  <meta property="og:image" content="https://finchtalent.com/images/hero-bg.jpg" />
+  <meta property="og:locale" content="en_GB" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root{
+      --bg:#080808;--bg2:#0e0e0e;--bg3:#161616;--card:#111;
+      --red:#ff5845;--red2:#e04030;--rdim:rgba(255,88,69,.09);
+      --w:#fff;--muted:rgba(255,255,255,.5);--dim:rgba(255,255,255,.25);
+      --border:rgba(255,255,255,.07);--border2:rgba(255,255,255,.13);
+      --nav-h:76px;
+    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--w);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;cursor:none}
+    a{text-decoration:none;color:inherit}
+    ul{list-style:none}
+    img{display:block;max-width:100%}
+    button{font-family:inherit;cursor:pointer;border:none}
+
+    /* Progress */
+    #pb{position:fixed;top:0;left:0;height:2px;background:var(--red);width:0;z-index:400;transition:width .08s linear}
+
+    /* Cursor */
+    #cd,#cr{position:fixed;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);opacity:0}
+    #cd{width:5px;height:5px;background:var(--red);transition:opacity .3s}
+    #cr{width:36px;height:36px;border:1px solid rgba(255,88,69,.4);transition:opacity .3s,width .4s cubic-bezier(.16,1,.3,1),height .4s cubic-bezier(.16,1,.3,1)}
+    body.con #cd,body.con #cr{opacity:1}
+    body.cex #cr{width:52px;height:52px;border-color:rgba(255,88,69,.65)}
+
+    /* Nav */
+    nav{position:fixed;top:0;left:0;right:0;z-index:200;height:var(--nav-h);transition:background .35s,box-shadow .35s,transform .3s}
+    nav.scrolled{background:rgba(8,8,8,.96);backdrop-filter:blur(20px);box-shadow:0 1px 0 var(--border)}
+    nav.up{transform:translateY(-100%)}
+    .ni{display:flex;align-items:center;justify-content:space-between;height:100%;max-width:1320px;margin:0 auto;padding:0 40px}
+    .logo img{height:38px;width:auto}
+    .nl{display:flex;align-items:center;gap:36px}
+    .nl a{font-size:13px;font-weight:500;color:rgba(255,255,255,.55);letter-spacing:.015em;transition:color .2s}
+    .nl a:hover{color:var(--w)}
+    .nact{color:var(--w)!important}
+    .ncta{background:var(--red)!important;color:#fff!important;padding:9px 22px;border-radius:2px;font-weight:700!important;font-size:12px!important;letter-spacing:.04em;transition:background .2s,transform .2s!important}
+    .ncta:hover{background:var(--red2)!important;transform:translateY(-1px)}
+    .ndd{position:relative}
+    .ndd::after{content:'';position:absolute;bottom:-16px;left:0;right:0;height:16px}
+    .ndd>a{display:flex;align-items:center;gap:5px;cursor:pointer}
+    .ndd>a::after{content:'';width:5px;height:5px;flex-shrink:0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-1px);transition:transform .2s}
+    .ndd:hover>a::after{transform:rotate(-135deg) translateY(1px)}
+    .ddm{position:absolute;top:calc(100% + 16px);left:50%;transform:translateX(-50%) translateY(-6px);background:rgba(10,10,10,.98);backdrop-filter:blur(24px);border:1px solid var(--border2);border-radius:4px;padding:6px;min-width:220px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;box-shadow:0 16px 48px rgba(0,0,0,.7);z-index:300}
+    .ndd:hover .ddm{opacity:1;pointer-events:all;transform:translateX(-50%) translateY(0)}
+    .ddl{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.25);padding:8px 12px 4px;display:block}
+    .ddm a{display:block;padding:9px 12px;font-size:13px!important;font-weight:500;color:rgba(255,255,255,.6)!important;border-radius:2px;transition:color .15s,background .15s}
+    .ddm a:hover{color:var(--w)!important;background:rgba(255,255,255,.05)}
+    .ham{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+    .ham span{display:block;width:22px;height:2px;background:var(--w);transition:all .3s;border-radius:1px}
+    .ham.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    .ham.open span:nth-child(2){opacity:0}
+    .ham.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+    .mmenu{display:none;position:fixed;top:var(--nav-h);left:0;right:0;background:#0b0b0b;border-bottom:1px solid var(--border);padding:12px 24px 24px;flex-direction:column;z-index:190}
+    .mmenu.open{display:flex}
+    .mmenu a{font-size:15px;font-weight:500;color:rgba(255,255,255,.65);padding:14px 0;border-bottom:1px solid var(--border);transition:color .2s}
+    .mmenu a:last-child{border:none}
+    .mmenu a:hover{color:var(--w)}
+    .mmenu .ncta{margin-top:12px;text-align:center;padding:14px!important}
+
+    /* Layout */
+    .wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+    section{padding:72px 0}
+
+    /* Reveal */
+    .rev{opacity:0;transform:translateY(36px);transition:opacity .9s ease,transform .9s cubic-bezier(.16,1,.3,1)}
+    .rev.in{opacity:1;transform:none}
+    .rl{opacity:0;transform:translateX(-36px);transition:opacity .9s ease,transform .9s cubic-bezier(.16,1,.3,1)}
+    .rl.in{opacity:1;transform:none}
+    .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+    /* Tag */
+    .tag{display:inline-flex;align-items:center;gap:10px;font-size:10px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+    .tag::before{content:'';width:18px;height:1px;background:var(--red);flex-shrink:0}
+
+    /* Section headings */
+    .sec-h{font-size:clamp(38px,4.8vw,68px);font-weight:900;letter-spacing:-.04em;line-height:1.02;margin-bottom:4px}
+    .sec-sub{font-size:16px;color:var(--muted);max-width:520px;line-height:1.75}
+
+    /* Buttons */
+    .btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:2px;font-size:13px;font-weight:700;letter-spacing:.04em;transition:transform .25s,box-shadow .25s;overflow:hidden}
+    .btn svg{flex-shrink:0;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+    .btn:hover svg{transform:translateX(5px)}
+    .btn-r{background:var(--red);color:#fff}
+    .btn-r::before{content:'';position:absolute;inset:0;background:var(--red2);transform:translateX(-101%);transition:transform .32s cubic-bezier(.16,1,.3,1)}
+    .btn-r:hover::before{transform:translateX(0)}
+    .btn-r:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(255,88,69,.32)}
+    .btn-r>*{position:relative;z-index:1}
+    .btn-o{background:transparent;color:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.18)}
+    .btn-o:hover{color:#fff;border-color:rgba(255,255,255,.45);transform:translateY(-1px)}
+
+    /* ══ HERO ══ */
+    #hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding-top:calc(var(--nav-h) + 56px);overflow:hidden}
+    .hbg{position:absolute;inset:0;background:url('images/hero-bg.jpg') center/cover no-repeat;will-change:transform;transform-origin:center top}
+    .hbg::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,rgba(8,8,8,.97) 38%,rgba(8,8,8,.78) 100%),linear-gradient(to top,rgba(8,8,8,.9) 0%,transparent 35%)}
+    /* ── Hero photo layer (overlays .hbg, fades away when video loads) ── */
+    .hphoto{position:absolute;inset:0;z-index:1;background:url('images/background-2.jpg') center 30%/cover no-repeat;transition:opacity 2s ease}
+    .hphoto::before{content:'';position:absolute;inset:0;background:linear-gradient(110deg,rgba(8,8,8,.72) 28%,rgba(8,8,8,.32) 100%)}
+    .hphoto::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(8,8,8,.85) 0%,transparent 50%)}
+    .hgrid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:100px 100px;mask-image:radial-gradient(ellipse 70% 80% at 15% 50%,black 0%,transparent 100%)}
+    .hacc{position:absolute;top:0;left:0;bottom:0;width:3px;z-index:2;background:linear-gradient(to bottom,transparent,var(--red) 18%,var(--red) 82%,transparent)}
+    .hinner{position:relative;z-index:3;width:100%;max-width:1320px;margin:0 auto;padding:0 40px}
+    .hkicker{display:inline-flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--red);margin-bottom:36px}
+    .hkicker-line{width:32px;height:1px;background:var(--red)}
+    .hh1{font-size:clamp(52px,6vw,96px);font-weight:900;line-height:.93;letter-spacing:-.045em;margin-bottom:32px;max-width:820px}
+    .hh1 .hl{overflow:hidden;display:block;padding-bottom:.2em}
+    .hh1 em{color:var(--red);font-style:italic}
+    .hh1 .soft{color:rgba(255,255,255,.32)}
+    .hdesc{font-size:16px;color:var(--muted);max-width:460px;line-height:1.8;margin-bottom:36px}
+    .hbtns{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+    .hfoot{position:relative;z-index:3;border-top:1px solid var(--border);display:flex;align-items:stretch}
+    .hstat{flex:1;padding:32px 40px;border-right:1px solid var(--border);display:flex;flex-direction:column;justify-content:center}
+    .hstat:last-child{border:none}
+    .hstat-v{font-size:clamp(30px,3.8vw,52px);font-weight:900;letter-spacing:-.045em;line-height:1;color:var(--w)}
+    .hstat-l{font-size:12px;color:rgba(255,255,255,.3);margin-top:6px}
+
+    /* ══ MARQUEE ══ */
+    .mwrap{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--bg2);padding:15px 0}
+    .mtrack{display:flex;width:max-content;will-change:transform}
+    .mitem{display:flex;align-items:center;gap:52px;padding-right:52px;font-size:11px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.18);white-space:nowrap}
+    .mdot{width:4px;height:4px;border-radius:50%;background:var(--red);opacity:.45;flex-shrink:0}
+    @keyframes mscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* ══ HOW WE WORK ══ */
+    #how{background:var(--bg2)}
+    .how-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-top:16px}
+    .how-stmt{font-size:clamp(28px,3.2vw,48px);font-weight:900;line-height:.98;letter-spacing:-.04em}
+    .how-stmt em{font-style:italic;color:rgba(255,255,255,.28)}
+    .how-body{font-size:16px;color:var(--muted);line-height:1.8;margin-top:14px;max-width:420px}
+    .how-list{display:flex;flex-direction:column}
+    .di{display:grid;grid-template-columns:52px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--border);transition:border-color .3s}
+    .di:first-child{border-top:1px solid var(--border)}
+    .di:hover{border-color:rgba(255,255,255,.18)}
+    .di-n{font-size:11px;font-weight:700;letter-spacing:.12em;color:rgba(255,88,69,.45);padding-top:3px}
+    .di-c h3{font-size:17px;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+    .di-c p{font-size:14px;color:var(--muted);line-height:1.7}
+    .hw-carousel{overflow:hidden;width:100%}
+    .hw-track{display:flex;width:100%;transition:transform .55s cubic-bezier(.16,1,.3,1)}
+    .hw-page{flex:0 0 100%;min-width:0;display:flex;flex-direction:column}
+    .hw-footer{display:flex;align-items:center;justify-content:space-between;padding-top:16px;border-top:1px solid var(--border);margin-top:4px}
+    .dc-dots{display:flex;gap:8px;align-items:center}
+    .dc-dot{width:28px;height:2px;border:none;background:rgba(255,255,255,.15);cursor:pointer;padding:0;border-radius:1px;transition:background .25s,width .25s}
+    .dc-dot.active{background:var(--red);width:40px}
+    .dc-btns{display:flex;gap:8px}
+    .dc-btn{width:38px;height:38px;border:1px solid var(--border2);background:transparent;color:rgba(255,255,255,.5);cursor:pointer;border-radius:2px;display:flex;align-items:center;justify-content:center;transition:border-color .2s,color .2s}
+    .dc-btn:hover{border-color:var(--red);color:var(--red)}
+    .dc-btn:disabled{opacity:.25;cursor:not-allowed;pointer-events:none}
+
+    /* ══ TIMELINE ══ */
+    #timeline{background:var(--bg)}
+    .tl-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;border:1px solid var(--border);border-radius:4px;overflow:hidden}
+    .tl{position:relative;padding:44px 32px;overflow:hidden;border-right:1px solid var(--border);transition:background .4s}
+    .tl:last-child{border:none}
+    .tl:hover{background:var(--bg3)}
+    .tl-bnum{position:absolute;top:-8px;right:-8px;font-size:clamp(88px,10vw,148px);font-weight:900;color:rgba(255,255,255,.02);line-height:1;letter-spacing:-.05em;pointer-events:none;user-select:none}
+    .tl-num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--border2);font-size:11px;font-weight:800;color:var(--red);letter-spacing:.05em;margin-bottom:24px}
+    .tl-t{font-size:18px;font-weight:800;margin-bottom:12px;letter-spacing:-.02em}
+    .tl-d{font-size:13px;color:var(--muted);line-height:1.7}
+
+    /* ══ SECTORS ══ */
+    #sectors{background:var(--bg2)}
+    .sec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:16px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+    .sc{background:var(--card);padding:48px 36px;position:relative;overflow:hidden;transition:background .35s}
+    .sc:hover{background:#171717}
+    .sc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+    .sc:hover::after{transform:scaleX(1)}
+    .sc-n{font-size:10px;font-weight:700;letter-spacing:.26em;color:rgba(255,88,69,.4);margin-bottom:20px}
+    .sc-t{font-size:clamp(20px,2vw,26px);font-weight:900;letter-spacing:-.03em;margin-bottom:14px}
+    .sc-d{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:24px}
+    .sc-tags{display:flex;flex-wrap:wrap;gap:6px}
+    .sc-tag{font-size:11px;color:rgba(255,255,255,.28);padding:4px 10px;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:2px}
+    @media(max-width:900px){.sec-grid{grid-template-columns:1fr}}
+
+    /* ══ SALARY GUIDES ══ */
+    #guides{background:var(--bg2)}
+    .guides-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:16px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+    .gc{background:var(--card);padding:56px 48px;position:relative;overflow:hidden;transition:background .35s;display:flex;flex-direction:column}
+    .gc:hover{background:#171717}
+    .gc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+    .gc:hover::after{transform:scaleX(1)}
+    .gc-n{font-size:10px;font-weight:700;letter-spacing:.26em;color:rgba(255,88,69,.4);margin-bottom:20px}
+    .gc-t{font-size:clamp(22px,2.2vw,30px);font-weight:900;letter-spacing:-.03em;margin-bottom:14px}
+    .gc-d{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:32px;flex:1}
+    .gc-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:32px}
+    .gc-tag{font-size:11px;color:rgba(255,255,255,.28);padding:4px 10px;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:2px}
+    .gc-link{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--red);transition:gap .25s}
+    .gc-link:hover{gap:14px}
+
+    /* ══ LIVE ROLES ══ */
+    #roles{background:var(--bg)}
+    .roles-box{border:1px solid var(--border);border-radius:4px;padding:80px 72px;display:flex;align-items:center;justify-content:space-between;gap:48px;position:relative;overflow:hidden;background:var(--bg2);transition:border-color .4s}
+    .roles-box:hover{border-color:var(--border2)}
+    .roles-box::before{content:'';position:absolute;top:0;left:0;width:3px;bottom:0;background:linear-gradient(to bottom,transparent,var(--red) 30%,var(--red) 70%,transparent)}
+    .rb-left{flex:1}
+    .rb-t{font-size:clamp(32px,4vw,56px);font-weight:900;letter-spacing:-.04em;line-height:1.04;margin-bottom:16px}
+    .rb-d{font-size:16px;color:var(--muted);line-height:1.75;max-width:480px}
+    .rb-right{flex-shrink:0}
+
+    /* ══ CONTACT ══ */
+    #contact{background:var(--bg2)}
+    .ct-wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:80px;align-items:start;margin-top:16px}
+    .ct-lede{font-size:16px;color:var(--muted);line-height:1.8;margin-bottom:48px}
+    .ct-dets{display:flex;flex-direction:column}
+    .ctd{padding:20px 0;border-bottom:1px solid var(--border)}
+    .ctd:first-child{border-top:1px solid var(--border)}
+    .ctd-tag{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:6px}
+    .ctd-val{font-size:16px;font-weight:700}
+    .ctd-val a{color:inherit;transition:color .2s}
+    .ctd-val a:hover{color:var(--red)}
+    .ct-promise{margin-top:40px;padding:24px;border:1px solid var(--border);border-radius:4px;background:rgba(255,88,69,.04)}
+    .ct-promise-t{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+    .ct-promise-d{font-size:13px;color:rgba(255,255,255,.45);line-height:1.7}
+
+    /* ── Faces strip ── */
+    .faces-strip{padding:80px 0;border-top:1px solid var(--border)}
+    .faces-label{max-width:1320px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .faces-label-l{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+    .faces-label-r{font-size:13px;color:var(--muted)}
+    .faces-inner{max-width:1320px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:3px}
+    .face-card{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--bg2)}
+    .face-card img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .7s cubic-bezier(.16,1,.3,1);filter:grayscale(20%)}
+    .face-card:hover img{transform:scale(1.06);filter:grayscale(0%)}
+    .face-card::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(8,8,8,.65) 0%,transparent 55%)}
+    @media(max-width:700px){
+      .faces-inner{grid-template-columns:1fr;gap:3px}
+      .face-card{aspect-ratio:4/3}
+      .faces-strip{padding:56px 0}
+      .faces-label{padding:0 24px;flex-direction:column;align-items:flex-start;gap:8px}
+      .faces-inner{padding:0 24px}
+    }
+
+    /* ── Contact portrait ── */
+    .ct-portrait{border-radius:4px;overflow:hidden;margin-bottom:32px;position:relative;max-width:280px}
+    .ct-portrait img{width:100%;display:block;object-fit:cover;object-position:top;border-radius:4px;border:1px solid var(--border)}
+    .ct-portrait-caption{position:absolute;bottom:0;left:0;right:0;padding:18px 18px 16px;background:linear-gradient(to top,rgba(8,8,8,.88) 0%,transparent 100%)}
+    .ct-portrait-name{font-size:13px;font-weight:700}
+    .ct-portrait-role{font-size:11px;color:var(--muted);margin-top:2px}
+
+    /* Form */
+    .hform{display:flex;flex-direction:column;gap:16px}
+    .fg{display:flex;flex-direction:column;gap:8px}
+    .fg label{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.38)}
+    .fg input,.fg textarea,.fg select{background:rgba(255,255,255,.04);border:1px solid var(--border2);border-radius:2px;padding:13px 16px;font-size:14px;color:var(--w);font-family:inherit;outline:none;transition:border-color .2s,background .2s}
+    .fg input::placeholder,.fg textarea::placeholder{color:rgba(255,255,255,.18)}
+    .fg input:focus,.fg textarea:focus,.fg select:focus{border-color:rgba(255,88,69,.5);background:rgba(255,255,255,.06)}
+    .fg textarea{resize:vertical;min-height:110px}
+    .fg select{appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7' viewBox='0 0 10 7'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23666' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+    .fg select option{background:#1a1a1a}
+    .frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .fbtn{background:var(--red);color:#fff;border:none;padding:14px 28px;border-radius:2px;font-size:13px;font-weight:700;letter-spacing:.04em;cursor:pointer;display:inline-flex;align-items:center;gap:10px;align-self:flex-start;transition:background .2s,transform .2s,box-shadow .2s}
+    .fbtn:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 12px 32px rgba(255,88,69,.3)}
+    .fbtn:disabled{opacity:.6;cursor:not-allowed;transform:none!important;box-shadow:none!important}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .spin{width:14px;height:14px;border:2px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:spin .6s linear infinite;flex-shrink:0}
+    .fsuc{display:none;padding:40px 0}
+    .fsuc-i{font-size:30px;margin-bottom:16px}
+    .fsuc-t{font-size:22px;font-weight:800;margin-bottom:10px}
+    .fsuc-s{font-size:15px;color:var(--muted);line-height:1.7}
+
+    /* ══ FOOTER ══ */
+    footer{background:#050505;border-top:1px solid var(--border)}
+    .fi{max-width:1320px;margin:0 auto;padding:64px 40px 48px;display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:48px}
+    .flogo img{height:32px;opacity:.8}
+    .ftag{font-size:13px;color:rgba(255,255,255,.32);line-height:1.7;margin-top:14px;max-width:240px}
+    .fsoc{margin-top:20px}
+    .fsoc a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--border2);border-radius:3px;color:rgba(255,255,255,.35);transition:all .2s}
+    .fsoc a:hover{border-color:var(--red);color:var(--red)}
+    .fcl{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.22);margin-bottom:18px}
+    .flinks{display:flex;flex-direction:column;gap:10px}
+    .flinks a{font-size:13px;color:rgba(255,255,255,.42);transition:color .2s}
+    .flinks a:hover{color:var(--w)}
+    .fci{margin-bottom:16px}
+    .fcil{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.22);margin-bottom:4px}
+    .fciv{font-size:13px;font-weight:600;color:rgba(255,255,255,.55)}
+    .fciv a{color:inherit;transition:color .2s}
+    .fciv a:hover{color:var(--w)}
+    .fbot{border-top:1px solid var(--border);padding:20px 40px;max-width:1320px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+    .fcp{font-size:11px;color:rgba(255,255,255,.18)}
+    .fbl{display:flex;gap:20px}
+    .fbl a{font-size:11px;color:rgba(255,255,255,.18);transition:color .2s}
+    .fbl a:hover{color:rgba(255,255,255,.5)}
+
+    /* Mobile CTA */
+    .mcta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:89;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(8,8,8,.97);backdrop-filter:blur(16px);border-top:1px solid var(--border)}
+    .mcta a{display:block;background:var(--red);color:#fff;text-align:center;padding:14px;border-radius:3px;font-weight:700;font-size:15px}
+
+    /* Responsive */
+    @media(max-width:1100px){
+      .how-layout{grid-template-columns:1fr;gap:48px}
+      .ct-wrap{grid-template-columns:1fr;gap:48px}
+      .roles-box{flex-direction:column;align-items:flex-start;padding:56px 40px}
+    }
+    @media(max-width:900px){
+      :root{--nav-h:56px}
+      body{cursor:auto}
+      #cd,#cr{display:none}
+      nav{background:rgba(8,8,8,.97);backdrop-filter:blur(16px)}
+      .nl{display:none}
+      .ham{display:flex}
+      section{padding:56px 0}
+      .wrap{padding:0 24px}
+      .hinner{padding:0 24px}
+      .hh1{font-size:clamp(48px,10vw,80px)}
+      .tl-grid{grid-template-columns:1fr}
+      .tl{border-right:none;border-bottom:1px solid var(--border)}
+      .tl:last-child{border-bottom:none}
+      .guides-grid{grid-template-columns:1fr}
+      .hfoot{flex-direction:column}
+      .hstat{border-right:none;border-bottom:1px solid var(--border);padding:24px}
+      .hstat:last-child{border:none}
+      .fi{grid-template-columns:1fr 1fr;gap:32px;padding:48px 24px 36px}
+      .fbrand{grid-column:1/-1}
+      .fbot{padding:16px 24px}
+      .mcta{display:block}
+      footer{padding-bottom:76px}
+      .roles-box{padding:40px 24px}
+    }
+    @media(max-width:640px){
+      .guides-grid{grid-template-columns:1fr}
+      .frow{grid-template-columns:1fr}
+      .fi{grid-template-columns:1fr}
+      .hh1{font-size:clamp(42px,12vw,64px)}
+    }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+
+  <div id="cd"></div><div id="cr"></div>
+  <div id="pb"></div>
+
+  <!-- Nav -->
+  <nav id="nav">
+    <div class="ni">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Finch Talent Solutions" /></a>
+      <ul class="nl">
+        <li><a href="hire.html">Employers</a></li>
+        <li><a href="candidates.html" class="nact">Candidates</a></li>
+        <li><a href="careers.html" class="nav-live"><span class="nav-live-dot"></span>Live Jobs</a></li>
+        <li class="ndd">
+          <a>Resources</a>
+          <ul class="ddm">
+            <span class="ddl">Guides</span>
+            <li><a href="fm-salary-guide-2026.html">FM Salary Guide 2026</a></li>
+            <li><a href="fire-security-salary-survey-2026.html">Fire &amp; Security Survey 2026</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact" class="ncta">Register Interest</a></li>
+      </ul>
+      <div class="ham" id="ham"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="mmenu" id="mmenu">
+    <a href="hire.html">Employers</a>
+    <a href="candidates.html" style="color:#fff;font-weight:700">Candidates</a>
+    <a href="careers.html">Live Jobs</a>
+    <a href="fm-salary-guide-2026.html">FM Salary Guide 2026</a>
+    <a href="fire-security-salary-survey-2026.html">Fire &amp; Security Survey 2026</a>
+    <a href="#contact" class="ncta">Register Interest</a>
+  </div>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hbg" id="hbg"></div>
+    <div class="hphoto" aria-hidden="true"></div>
+    <div class="hinner">
+      <div class="hkicker"><span class="hkicker-line"></span>Candidates</div>
+      <h1 class="hh1">
+        <span class="hl">Your next</span>
+        <span class="hl"><em>move,</em></span>
+        <span class="hl"><span class="soft">handled</span></span>
+        <span class="hl"><span class="soft">properly.</span></span>
+      </h1>
+      <p class="hdesc">Specialist search for FM, building services, and fire &amp; security professionals. Confidential, honest, and handled by someone who knows your sector inside out.</p>
+      <div class="hbtns">
+        <a href="#contact" class="btn btn-r">
+          <span>Register Today</span>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#how" class="btn btn-o">How It Works</a>
+      </div>
+    </div>
+    <div class="hfoot">
+      <div class="hstat">
+        <div class="hstat-v">FM</div>
+        <div class="hstat-l">Facilities Management specialists</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-v">M&amp;E</div>
+        <div class="hstat-l">Building Services &amp; Engineering</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-v">F&amp;S</div>
+        <div class="hstat-l">Fire &amp; Security professionals</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-v">1:1</div>
+        <div class="hstat-l">Senior consultant, start to finish</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="mwrap" aria-hidden="true">
+    <div class="mtrack">
+      <div class="mitem">Confidential Search<span class="mdot"></span></div>
+      <div class="mitem">Real Market Advice<span class="mdot"></span></div>
+      <div class="mitem">No CV Sharing Without Consent<span class="mdot"></span></div>
+      <div class="mitem">Interview Preparation<span class="mdot"></span></div>
+      <div class="mitem">Salary Benchmarking<span class="mdot"></span></div>
+      <div class="mitem">Direct Access to Decision Makers<span class="mdot"></span></div>
+      <div class="mitem">Perm &amp; Contract<span class="mdot"></span></div>
+      <div class="mitem">Honest Feedback<span class="mdot"></span></div>
+      <div class="mitem">Confidential Search<span class="mdot"></span></div>
+      <div class="mitem">Real Market Advice<span class="mdot"></span></div>
+      <div class="mitem">No CV Sharing Without Consent<span class="mdot"></span></div>
+      <div class="mitem">Interview Preparation<span class="mdot"></span></div>
+      <div class="mitem">Salary Benchmarking<span class="mdot"></span></div>
+      <div class="mitem">Direct Access to Decision Makers<span class="mdot"></span></div>
+      <div class="mitem">Perm &amp; Contract<span class="mdot"></span></div>
+      <div class="mitem">Honest Feedback<span class="mdot"></span></div>
+    </div>
+  </div>
+
+  <!-- How We Work -->
+  <section id="how">
+    <div class="wrap">
+      <div class="tag rev">How We Work</div>
+      <div class="how-layout">
+        <div class="rev">
+          <p class="how-stmt">A search built<br>around<br><em>you.</em></p>
+          <p class="how-body">Most recruiters send your CV to anyone who'll look at it. We do the opposite — understand what you actually want, then move quietly and precisely to find it.</p>
+        </div>
+        <div class="hw-carousel rev">
+          <div class="hw-track" id="hwTrack">
+            <div class="hw-page">
+              <div class="di">
+                <div class="di-n">01</div>
+                <div class="di-c"><h3><span class="proc-hl">We understand</span> what you want</h3><p>A proper conversation — not a quick call to harvest your details. We need to know what good looks like for you: role, environment, culture, and number.</p></div>
+              </div>
+              <div class="di" style="border-bottom:none">
+                <div class="di-n">02</div>
+                <div class="di-c"><h3><span class="proc-hl">Your CV</span> goes nowhere without your say</h3><p>Nothing is shared until you've approved it. We tell you the company, the context, and why we think it's worth your time — before your name goes anywhere.</p></div>
+              </div>
+            </div>
+            <div class="hw-page">
+              <div class="di">
+                <div class="di-n">03</div>
+                <div class="di-c"><h3><span class="proc-hl">Honest advice</span> at every stage</h3><p>If we think you're interviewing at the wrong salary, we'll say so. If the role doesn't fit, we won't push it. Our job is to find the right move, not the quickest one.</p></div>
+              </div>
+              <div class="di" style="border-bottom:none">
+                <div class="di-n">04</div>
+                <div class="di-c"><h3><span class="proc-hl">We stay</span> in it with you</h3><p>Offer negotiation, notice period navigation, counter-offer handling — we're with you through the parts that matter most, not just the shortlist.</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="hw-footer">
+            <div class="dc-dots">
+              <button class="dc-dot active" data-p="0" aria-label="Page 1"></button>
+              <button class="dc-dot" data-p="1" aria-label="Page 2"></button>
+            </div>
+            <div class="dc-btns">
+              <button class="dc-btn" id="hwPrev" aria-label="Previous">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="dc-btn" id="hwNext" aria-label="Next">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline (pinned scroll) -->
+  <div class="pin-outer" id="tlOuter" style="background:var(--bg)">
+    <section id="timeline" class="pin-section" style="background:var(--bg)">
+      <div class="pin-layout">
+        <div class="pin-left">
+          <div class="tag">The Process</div>
+          <h2 class="sec-h">From first call<br>to first day.</h2>
+          <p class="sec-sub">Three stages. No unnecessary steps. No being passed between consultants.</p>
+          <div class="pin-dots">
+            <div class="pind"><span class="pind-n">01</span><span class="pind-t">Discovery Call</span></div>
+            <div class="pind"><span class="pind-n">02</span><span class="pind-t">Targeted Introductions</span></div>
+            <div class="pind"><span class="pind-n">03</span><span class="pind-t">Offer &amp; Beyond</span></div>
+          </div>
+        </div>
+        <div class="pin-right">
+          <div class="pstep">
+            <div class="pstep-bnum">01</div>
+            <h3 class="pstep-t"><span class="proc-hl">Discovery</span> Call</h3>
+            <p class="pstep-d">A real conversation about where you are and where you want to get to. We talk role, market, package, and what you'd need to actually move. No scripts, no sales patter.</p>
+          </div>
+          <div class="pstep">
+            <div class="pstep-bnum">02</div>
+            <h3 class="pstep-t"><span class="proc-hl">Targeted</span> Introductions</h3>
+            <p class="pstep-d">We identify opportunities that genuinely fit — live roles and unadvertised positions in our network. Each introduction is briefed properly so you arrive in context, not cold.</p>
+          </div>
+          <div class="pstep">
+            <div class="pstep-bnum">03</div>
+            <h3 class="pstep-t"><span class="proc-hl">Offer</span> &amp; Beyond</h3>
+            <p class="pstep-d">When an offer lands, we help you evaluate it properly, handle the negotiation, and navigate the notice period. We're available on your phone — not just by email.</p>
+          </div>
+        </div>
+      </div>
+      <div class="pin-bar"><div class="pin-bar-fill" id="tlBar"></div></div>
+    </section>
+  </div>
+
+  <!-- Sectors -->
+  <section id="sectors">
+    <div class="wrap">
+      <div class="rev">
+        <div class="tag">Our Sectors</div>
+        <h2 class="sec-h">Specialist across<br>six sectors.</h2>
+        <p class="sec-sub">We don't recruit across everything. We go deep in the sectors we know, so our advice and networks are genuinely useful.</p>
+      </div>
+      <div class="sec-grid rev">
+        <div class="sc d1">
+          <div class="sc-n">01</div><h3 class="sc-t">Facilities Management</h3>
+          <p class="sc-d">From contract managers and operations directors to mobilisation leads and CAFM specialists. Hard and soft services, TFM and specialist FM.</p>
+          <div class="sc-tags"><span class="sc-tag">Contract Director</span><span class="sc-tag">FM Manager</span><span class="sc-tag">Operations Lead</span><span class="sc-tag">CAFM</span><span class="sc-tag">Mobilisation</span></div>
+        </div>
+        <div class="sc d2">
+          <div class="sc-n">02</div><h3 class="sc-t">Building Services</h3>
+          <p class="sc-d">M&amp;E, HVAC, BMS, and energy specialists across commercial, critical, and residential environments. From engineers through to project and sector directors.</p>
+          <div class="sc-tags"><span class="sc-tag">M&amp;E Engineer</span><span class="sc-tag">BMS Specialist</span><span class="sc-tag">HVAC Engineer</span><span class="sc-tag">Project Director</span><span class="sc-tag">Energy Manager</span></div>
+        </div>
+        <div class="sc d3">
+          <div class="sc-n">03</div><h3 class="sc-t">Fire &amp; Security</h3>
+          <p class="sc-d">Fire detection, suppression, access control, and CCTV — from field engineers and estimators through to regional and national management roles.</p>
+          <div class="sc-tags"><span class="sc-tag">Fire Engineer</span><span class="sc-tag">Estimator</span><span class="sc-tag">Regional Manager</span><span class="sc-tag">Service Manager</span><span class="sc-tag">BDM</span></div>
+        </div>
+        <div class="sc d1">
+          <div class="sc-n">04</div><h3 class="sc-t">Engineering &amp; Manufacturing</h3>
+          <p class="sc-d">Industrial and technical talent across process, utilities and the built environment. From field engineers through to operations and engineering directors.</p>
+          <div class="sc-tags"><span class="sc-tag">Service Engineer</span><span class="sc-tag">Production Manager</span><span class="sc-tag">Engineering Director</span><span class="sc-tag">Operations Manager</span></div>
+        </div>
+        <div class="sc d2">
+          <div class="sc-n">05</div><h3 class="sc-t">Construction &amp; Built Environment</h3>
+          <p class="sc-d">Commercial, infrastructure and project-focused roles across the built environment. From estimators and surveyors through to project and construction directors.</p>
+          <div class="sc-tags"><span class="sc-tag">Project Manager</span><span class="sc-tag">Quantity Surveyor</span><span class="sc-tag">Estimator</span><span class="sc-tag">Construction Director</span></div>
+        </div>
+        <div class="sc d3">
+          <div class="sc-n">06</div><h3 class="sc-t">Sector-Aligned Sales</h3>
+          <p class="sc-d">Business development and commercial talent that understands the sectors we recruit in. Revenue people who can speak the language.</p>
+          <div class="sc-tags"><span class="sc-tag">Business Development</span><span class="sc-tag">Key Account Manager</span><span class="sc-tag">Sales Director</span><span class="sc-tag">BDM</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Salary Guides -->
+  <section id="guides">
+    <div class="wrap">
+      <div class="rev">
+        <div class="tag">Market Intelligence</div>
+        <h2 class="sec-h">Know your worth<br>before you move.</h2>
+        <p class="sec-sub">Our annual salary guides cover real benchmarks across FM and fire &amp; security — not industry averages, but what's actually being paid in the market right now.</p>
+      </div>
+      <div class="guides-grid">
+        <div class="gc rev d1">
+          <div class="gc-n">Guide 01</div>
+          <h3 class="gc-t">FM Salary Guide 2026</h3>
+          <p class="gc-d">Salaries, trends, and hiring intentions across facilities management. From contract managers and operations directors to soft services and CAFM specialists.</p>
+          <div class="gc-tags"><span class="gc-tag">Contract Management</span><span class="gc-tag">Hard Services</span><span class="gc-tag">Soft FM</span><span class="gc-tag">TFM</span><span class="gc-tag">CAFM</span></div>
+          <a href="fm-salary-guide-2026.html" class="gc-link">
+            View Guide
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="gc rev d2">
+          <div class="gc-n">Guide 02</div>
+          <h3 class="gc-t">Fire &amp; Security Survey 2026</h3>
+          <p class="gc-d">Salary benchmarks and market conditions across fire detection, suppression, access control, and CCTV — from field engineers through to national management.</p>
+          <div class="gc-tags"><span class="gc-tag">Fire Detection</span><span class="gc-tag">Suppression</span><span class="gc-tag">Access Control</span><span class="gc-tag">CCTV</span><span class="gc-tag">NSI</span></div>
+          <a href="fire-security-salary-survey-2026.html" class="gc-link">
+            View Survey
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Roles CTA -->
+  <section id="roles">
+    <div class="wrap">
+      <div class="roles-box rev">
+        <div class="rb-left">
+          <div class="tag" style="margin-bottom:24px">Live Roles</div>
+          <p class="rb-t">Not every role<br>is advertised.</p>
+          <p class="rb-d">A significant number of the roles we fill never reach a job board. Register with us and we'll keep you in mind when the right opportunity comes up — quietly, and without you having to keep checking.</p>
+        </div>
+        <div class="rb-right">
+          <a href="#contact" class="btn btn-r">
+            <span>Register Now</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="rev">
+        <div class="tag">Get in Touch</div>
+        <h2 class="sec-h">Tell us about yourself.</h2>
+      </div>
+      <div class="ct-wrap">
+        <div class="rl">
+          <p class="ct-lede">Whether you're actively looking or just curious about what's out there, reach out. We'll have an honest conversation about the market and whether we can help.</p>
+          <div class="ct-dets">
+            <div class="ctd"><div class="ctd-tag">Contact</div><div class="ctd-val">Jack Finch</div></div>
+            <div class="ctd"><div class="ctd-tag">Email</div><div class="ctd-val"><a href="mailto:jack@finchtalent.com">jack@finchtalent.com</a></div></div>
+            <div class="ctd"><div class="ctd-tag">Phone</div><div class="ctd-val"><a href="tel:+447877991726">07877 991726</a></div></div>
+            <div class="ctd"><div class="ctd-tag">LinkedIn</div><div class="ctd-val"><a href="https://www.linkedin.com/in/finchtalent" target="_blank" rel="noopener">linkedin.com/in/finchtalent</a></div></div>
+          </div>
+          <div class="ct-promise">
+            <div class="ct-promise-t">Our promise to you</div>
+            <div class="ct-promise-d">Your details stay with us. Nothing goes anywhere without your explicit sign-off. We won't pester you, and we won't share your CV without a proper conversation first.</div>
+          </div>
+        </div>
+        <div class="rev">
+          <form class="hform" id="candForm" action="https://formspree.io/f/xnjwwawv" method="POST">
+            <div class="frow">
+              <div class="fg"><label for="cn">Your Name</label><input type="text" id="cn" name="name" required placeholder="James Taylor" /></div>
+              <div class="fg"><label for="cph">Phone</label><input type="tel" id="cph" name="phone" placeholder="07700 900000" /></div>
+            </div>
+            <div class="fg"><label for="ce">Email</label><input type="email" id="ce" name="email" required placeholder="james@email.com" /></div>
+            <div class="fg">
+              <label for="cs">Sector</label>
+              <select id="cs" name="sector">
+                <option value="">Select your sector...</option>
+                <option>Facilities Management</option>
+                <option>Building Services / M&amp;E</option>
+                <option>Fire &amp; Security</option>
+                <option>Engineering / Construction</option>
+                <option>Other / Multiple</option>
+              </select>
+            </div>
+            <div class="fg"><label for="cr2">Current / Most Recent Role</label><input type="text" id="cr2" name="current_role" placeholder="e.g. Contract Manager, M&amp;E Engineer..." /></div>
+            <div class="fg"><label for="cm">Anything we should know?</label><textarea id="cm" name="message" placeholder="What you're looking for, package expectations, timescales, anything confidential we should be aware of..."></textarea></div>
+            <input type="hidden" name="_subject" value="New candidate registration — Finch Talent" />
+            <button type="submit" class="fbtn" id="cbtn"><span id="cbtxt">Send Registration</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </form>
+          <div class="fsuc" id="candSuc"><div class="fsuc-i">✓</div><div class="fsuc-t">Registered — we'll be in touch.</div><div class="fsuc-s">Thanks for reaching out. Jack will come back to you within one business day for an initial conversation.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="fi">
+      <div class="fbrand">
+        <div class="flogo"><img src="images/logo.png" alt="Finch Talent Solutions" /></div>
+        <p class="ftag">Specialist recruitment for FM, building services, and fire &amp; security. Boutique by design.</p>
+        <div class="fsoc"><a href="https://www.linkedin.com/in/finchtalent" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a></div>
+      </div>
+      <div><div class="fcl">Navigate</div><div class="flinks"><a href="index.html">Home</a><a href="hire.html">Employers</a><a href="candidates.html">Candidates</a><a href="careers.html">Live Jobs</a></div></div>
+      <div><div class="fcl">Resources</div><div class="flinks"><a href="fm-salary-guide-2026.html">FM Salary Guide 2026</a><a href="fire-security-salary-survey-2026.html">Fire &amp; Security Survey</a></div></div>
+      <div>
+        <div class="fcl">Contact</div>
+        <div class="fci"><div class="fcil">Email</div><div class="fciv"><a href="mailto:jack@finchtalent.com">jack@finchtalent.com</a></div></div>
+        <div class="fci"><div class="fcil">Phone</div><div class="fciv"><a href="tel:+447877991726">07877 991726</a></div></div>
+        <div class="fci"><div class="fcil">LinkedIn</div><div class="fciv"><a href="https://www.linkedin.com/in/finchtalent" target="_blank" rel="noopener">finchtalent</a></div></div>
+      </div>
+    </div>
+    <div class="fbot">
+      <div class="fcp">© 2026 Finch Talent Solutions Ltd. All rights reserved.</div>
+      <div class="fbl"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div>
+    </div>
+  </footer>
+
+  <div class="mcta"><a href="#contact">Register Today →</a></div>
+
+  <script src="chatbot.js" defer></script>
+  <script src="animations.js" defer></script>
+  <script src="effects.js" defer></script>
+  <script>
+  (function(){
+    const ham=document.getElementById('ham'),mm=document.getElementById('mmenu');
+    ham.addEventListener('click',()=>{ham.classList.toggle('open');mm.classList.toggle('open')});
+    document.addEventListener('click',e=>{if(!ham.contains(e.target)&&!mm.contains(e.target)){ham.classList.remove('open');mm.classList.remove('open')}});
+
+    const nav=document.getElementById('nav');let ly=0;
+    window.addEventListener('scroll',()=>{const y=window.scrollY;nav.classList.toggle('scrolled',y>40);if(window.innerWidth<=900)nav.classList.toggle('up',y>ly&&y>80);ly=y},{passive:true});
+
+    const pb=document.getElementById('pb');
+    window.addEventListener('scroll',()=>{const h=document.documentElement;pb.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+    const ro=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:0.07,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.rev,.rl').forEach(el=>ro.observe(el));
+
+    if(window.matchMedia('(hover:hover)').matches&&window.innerWidth>900){
+      const cd=document.getElementById('cd'),cr=document.getElementById('cr');
+      let mx=0,my=0,rx=0,ry=0,live=false;
+      document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cd.style.left=mx+'px';cd.style.top=my+'px';if(!live){document.body.classList.add('con');live=true}},{passive:true});
+      (function loop(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;cr.style.left=rx+'px';cr.style.top=ry+'px';requestAnimationFrame(loop)})();
+      document.querySelectorAll('a,button,.di,.tl,.gc').forEach(el=>{el.addEventListener('mouseenter',()=>document.body.classList.add('cex'));el.addEventListener('mouseleave',()=>document.body.classList.remove('cex'))});
+    }
+
+    const hbg=document.getElementById('hbg');
+    if(hbg&&window.innerWidth>900)window.addEventListener('scroll',()=>{hbg.style.transform='translateY('+Math.round(window.scrollY*.3)+'px)'},{passive:true});
+
+    // How We Work carousel
+    (function(){
+      const track=document.getElementById('hwTrack');
+      if(!track)return;
+      const dots=document.querySelectorAll('#hwTrack~.hw-footer .dc-dot');
+      const prev=document.getElementById('hwPrev');
+      const next=document.getElementById('hwNext');
+      let cur=0,total=track.children.length;
+      function go(n){
+        cur=Math.max(0,Math.min(n,total-1));
+        track.style.transform='translateX(-'+cur*100+'%)';
+        dots.forEach((d,i)=>d.classList.toggle('active',i===cur));
+        prev.disabled=cur===0;
+        next.disabled=cur===total-1;
+      }
+      prev.addEventListener('click',()=>go(cur-1));
+      next.addEventListener('click',()=>go(cur+1));
+      dots.forEach(d=>d.addEventListener('click',()=>go(+d.dataset.p)));
+      let tx=0;
+      track.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+      track.addEventListener('touchend',e=>{const dx=tx-e.changedTouches[0].clientX;if(Math.abs(dx)>40)go(dx>0?cur+1:cur-1)},{passive:true});
+      go(0);
+    })();
+
+    document.getElementById('candForm').addEventListener('submit',async function(e){
+      e.preventDefault();
+      const btn=document.getElementById('cbtn'),txt=document.getElementById('cbtxt');
+      btn.disabled=true;txt.textContent='Sending…';
+      btn.insertAdjacentHTML('beforeend','<div class="spin"></div>');
+      try{
+        const r=await fetch(this.action,{method:'POST',body:new FormData(this),headers:{'Accept':'application/json'}});
+        if(r.ok){this.style.display='none';document.getElementById('candSuc').style.display='block'}else throw 0;
+      }catch{txt.textContent='Try again';btn.disabled=false;btn.querySelector('.spin')?.remove()}
+    });
+  })();
+  </script>
+</body>
+</html>

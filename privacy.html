@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Finch Talent Solutions</title>
+  <meta name="description" content="Privacy Policy for Finch Talent Solutions — how we collect, use and protect your personal data." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:#111111; --bg-2:#171717; --bg-3:#1e1e1e; --card:#1c1c1c;
+      --red:#ff5845; --red-dim:rgba(255,88,69,.12);
+      --white:#ffffff; --gray:#888;
+      --border:#282828; --border-2:#323232;
+      --nav-h:80px;
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background:var(--bg); color:var(--white); font-family:'Inter',sans-serif; line-height:1.6; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+    a { text-decoration:none; color:inherit; }
+    img { display:block; max-width:100%; }
+    button { font-family:inherit; cursor:pointer; border:none; }
+
+    /* ── Cursor ── */
+    @media (hover:hover) and (pointer:fine) { html { cursor:none; } a,button { cursor:none; } }
+    #cursor-dot  { position:fixed; z-index:99998; pointer-events:none; width:5px; height:5px; border-radius:50%; background:var(--red); top:0; left:0; transform:translate(-50%,-50%); will-change:transform; opacity:0; transition:opacity .3s; }
+    #cursor-dot.visible  { opacity:1; }
+    #cursor-ring { position:fixed; z-index:99997; pointer-events:none; width:38px; height:38px; border-radius:50%; border:1.5px solid rgba(255,88,69,.45); top:0; left:0; transform:translate(-50%,-50%); will-change:transform; opacity:0; transition:opacity .3s, width .5s cubic-bezier(.16,1,.3,1), height .5s cubic-bezier(.16,1,.3,1), border-color .3s; }
+    #cursor-ring.visible { opacity:1; }
+    #cursor-ring.hover   { width:56px; height:56px; border-color:var(--red); background:rgba(255,88,69,.07); }
+
+    /* ── Nav ── */
+    nav { position:fixed; top:0; left:0; right:0; z-index:100; height:var(--nav-h); background:rgba(17,17,17,.96); backdrop-filter:blur(16px); box-shadow:0 1px 0 var(--border); }
+    .nav-inner { display:flex; align-items:center; justify-content:space-between; height:100%; max-width:1200px; margin:0 auto; padding:0 32px; }
+    .logo img { height:44px; width:auto; }
+    .nav-links { display:flex; align-items:center; gap:36px; }
+    .nav-links a { font-size:13px; font-weight:500; color:rgba(255,255,255,.6); letter-spacing:.02em; transition:color .2s; }
+    .nav-links a:hover { color:var(--white); }
+    .nav-cta { background:var(--red) !important; color:var(--white) !important; padding:10px 24px; border-radius:3px; font-weight:700 !important; font-size:13px !important; letter-spacing:.03em; transition:background .2s, transform .15s !important; }
+    .nav-cta:hover { background:#e04030 !important; transform:translateY(-1px); }
+    /* ── Resources dropdown ── */
+    .nav-dropdown { position:relative; }
+    .nav-dropdown::after { content:''; position:absolute; bottom:-14px; left:0; right:0; height:14px; }
+    .nav-dropdown > a { display:flex; align-items:center; gap:5px; cursor:pointer; }
+    .nav-dropdown > a::after { content:''; width:5px; height:5px; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; transform:rotate(45deg) translateY(-1px); transition:transform .2s; flex-shrink:0; }
+    .nav-dropdown:hover > a::after { transform:rotate(-135deg) translateY(1px); }
+    .dropdown-menu { position:absolute; top:calc(100% + 14px); left:50%; transform:translateX(-50%) translateY(-6px); background:rgba(18,18,18,.97); backdrop-filter:blur(20px); border:1px solid rgba(255,255,255,.08); border-radius:6px; padding:6px 0; min-width:210px; opacity:0; pointer-events:none; transition:opacity .18s,transform .18s; box-shadow:0 12px 40px rgba(0,0,0,.6); z-index:300; list-style:none; }
+    .nav-dropdown:hover .dropdown-menu { opacity:1; pointer-events:all; transform:translateX(-50%) translateY(0); }
+    .dropdown-menu li { list-style:none; }
+    .dropdown-label { display:block; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.25); padding:10px 18px 4px; pointer-events:none; }
+    .dropdown-menu a { display:block; padding:8px 18px; font-size:12px !important; font-weight:500; color:rgba(255,255,255,.6) !important; white-space:nowrap; letter-spacing:.02em; transition:color .15s,background .15s; }
+    .dropdown-menu a:hover { color:var(--white) !important; background:rgba(255,255,255,.05); }
+    .hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:4px; }
+    .hamburger span { display:block; width:24px; height:2px; background:var(--white); transition:all .3s; }
+    .hamburger.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity:0; }
+    .hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+    .mobile-menu { display:none; position:fixed; top:var(--nav-h); left:0; right:0; background:#141414; border-bottom:1px solid var(--border); padding:20px 32px; flex-direction:column; gap:0; z-index:99; }
+    .mobile-menu.open { display:flex; }
+    .mobile-menu a { padding:14px 0; border-bottom:1px solid var(--border); font-size:15px; font-weight:500; color:rgba(255,255,255,.7); transition:color .2s; }
+    .mobile-menu a:last-child { border-bottom:none; }
+    .mobile-menu .nav-cta { margin-top:12px; text-align:center; border-radius:3px; padding:13px; background:var(--red) !important; border-bottom:none !important; }
+    /* ── Progress bar ── */
+    #progress-bar { position:fixed; top:0; left:0; height:2px; background:var(--red); width:0%; z-index:200; transition:width .1s linear; }
+    /* ── Mobile CTA bar ── */
+    .mobile-cta-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:89; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:rgba(15,15,15,.97); backdrop-filter:blur(16px); border-top:1px solid #282828; }
+    .mobile-cta-bar a { display:block; width:100%; background:var(--red); color:white; text-align:center; padding:14px; border-radius:3px; font-weight:700; font-size:15px; }
+    @media (max-width:900px) { .mobile-cta-bar { display:block; } }
+
+    /* ── Noise ── */
+    body::before { content:''; position:fixed; inset:0; z-index:-1; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E"); pointer-events:none; opacity:.4; }
+
+    /* ── Hero ── */
+    .policy-hero {
+      padding:calc(var(--nav-h) + 56px) 0 56px;
+      border-bottom:1px solid var(--border);
+    }
+    .policy-hero-inner { max-width:800px; margin:0 auto; padding:0 32px; }
+    .policy-eyebrow {
+      font-size:10px; font-weight:700; letter-spacing:.22em; text-transform:uppercase;
+      color:var(--red); margin-bottom:16px;
+      display:flex; align-items:center; gap:10px;
+    }
+    .policy-eyebrow::before { content:''; width:20px; height:1px; background:var(--red); }
+    .policy-title { font-size:clamp(32px,5vw,56px); font-weight:800; letter-spacing:-.03em; line-height:1.05; margin-bottom:16px; }
+    .policy-meta { font-size:13px; color:rgba(255,255,255,.35); }
+
+    /* ── Content ── */
+    .policy-body { max-width:800px; margin:0 auto; padding:56px 32px 96px; }
+    .policy-toc {
+      background:var(--card); border:1px solid var(--border); border-radius:8px;
+      padding:28px 32px; margin-bottom:56px;
+    }
+    .policy-toc-title { font-size:12px; font-weight:700; letter-spacing:.15em; text-transform:uppercase; color:rgba(255,255,255,.4); margin-bottom:16px; }
+    .policy-toc ol { padding-left:18px; display:flex; flex-direction:column; gap:8px; }
+    .policy-toc ol a { font-size:14px; color:rgba(255,255,255,.6); transition:color .2s; }
+    .policy-toc ol a:hover { color:var(--red); }
+
+    .policy-section { margin-bottom:52px; scroll-margin-top:calc(var(--nav-h) + 24px); }
+    .policy-section-num {
+      font-size:10px; font-weight:700; letter-spacing:.2em; text-transform:uppercase;
+      color:var(--red); margin-bottom:10px;
+    }
+    .policy-section h2 {
+      font-size:22px; font-weight:800; letter-spacing:-.02em; margin-bottom:20px;
+      padding-bottom:14px; border-bottom:1px solid var(--border);
+    }
+    .policy-section p {
+      font-size:14px; color:rgba(255,255,255,.65); line-height:1.85; margin-bottom:14px;
+    }
+    .policy-section p:last-child { margin-bottom:0; }
+    .policy-section ul, .policy-section ol {
+      padding-left:0; margin:14px 0; list-style:none; display:flex; flex-direction:column; gap:8px;
+    }
+    .policy-section ul li, .policy-section ol li {
+      font-size:14px; color:rgba(255,255,255,.65); line-height:1.75;
+      padding-left:20px; position:relative;
+    }
+    .policy-section ul li::before {
+      content:''; position:absolute; left:0; top:9px;
+      width:5px; height:5px; border-radius:50%; background:var(--red);
+    }
+    .policy-section ol { counter-reset:ol; }
+    .policy-section ol li { counter-increment:ol; }
+    .policy-section ol li::before { content:counter(ol) '.'; position:absolute; left:0; color:var(--red); font-weight:700; font-size:13px; }
+    .policy-section a { color:var(--red); }
+    .policy-section a:hover { text-decoration:underline; }
+    .policy-highlight {
+      background:var(--card); border-left:3px solid var(--red);
+      border-radius:0 4px 4px 0; padding:16px 20px; margin:20px 0;
+      font-size:13px; color:rgba(255,255,255,.6); line-height:1.7;
+    }
+
+    /* ── Footer ── */
+    footer { background:#0a0a0a; border-top:1px solid var(--border); }
+    .footer-main {
+      max-width:1200px; margin:0 auto; padding:64px 32px 56px;
+      display:grid; grid-template-columns:2fr 1fr 1fr 1.4fr; gap:48px;
+    }
+    .footer-logo img { height:34px; width:auto; opacity:.85; }
+    .footer-tagline { font-size:13px; color:rgba(255,255,255,.4); line-height:1.7; margin-top:16px; max-width:260px; }
+    .footer-social { margin-top:24px; display:flex; gap:10px; }
+    .footer-social-btn { width:36px; height:36px; border-radius:4px; border:1px solid var(--border-2); background:transparent; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,.4); transition:all .2s; text-decoration:none; }
+    .footer-social-btn:hover { border-color:var(--red); color:var(--red); }
+    .footer-col-title { font-size:10px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:rgba(255,255,255,.3); margin-bottom:20px; }
+    .footer-col-links { list-style:none; display:flex; flex-direction:column; gap:11px; }
+    .footer-col-links a { font-size:13px; color:rgba(255,255,255,.5); transition:color .2s; }
+    .footer-col-links a:hover { color:var(--white); }
+    .footer-contact-item { margin-bottom:18px; }
+    .footer-contact-label { font-size:10px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:rgba(255,255,255,.3); margin-bottom:4px; }
+    .footer-contact-val { font-size:13px; font-weight:600; color:rgba(255,255,255,.7); }
+    .footer-contact-val a { color:inherit; transition:color .2s; }
+    .footer-contact-val a:hover { color:var(--white); }
+    .footer-bottom { border-top:1px solid var(--border); padding:20px 32px; max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    .footer-copy { font-size:11px; color:rgba(255,255,255,.25); }
+    .footer-bottom-links { display:flex; gap:24px; }
+    .footer-bottom-links a { font-size:11px; color:rgba(255,255,255,.25); transition:color .2s; }
+    .footer-bottom-links a:hover { color:rgba(255,255,255,.6); }
+
+    @media (max-width:900px) {
+      :root { --nav-h:52px; }
+      .logo img { height:32px; }
+      .nav-links { display:none; }
+      .hamburger { display:flex; }
+      .policy-hero-inner, .policy-body { padding-left:20px; padding-right:20px; }
+      .footer-main { grid-template-columns:1fr 1fr; gap:36px; padding:48px 20px 40px; }
+      .footer-brand { grid-column:1/-1; }
+      .footer-bottom { padding:18px 20px; }
+    }
+    @media (max-width:540px) {
+      .footer-main { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="progress-bar"></div>
+
+  <!-- ── Nav ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Finch Talent Solutions" loading="eager" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="hire.html">Employers</a></li>
+        <li><a href="candidates.html">Candidates</a></li>
+        <li><a href="careers.html" class="nav-live"><span class="nav-live-dot"></span>Live Jobs</a></li>
+        <li class="nav-dropdown">
+          <a>Resources</a>
+          <ul class="dropdown-menu">
+            <span class="dropdown-label">Guides</span>
+            <li><a href="fm-salary-guide-2026.html">FM Salary Guide 2026</a></li>
+            <li><a href="fire-security-salary-survey-2026.html">Fire &amp; Security Survey 2026</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#contact" class="nav-cta">Get in Touch</a></li>
+        <div class="nav-underline" id="navUnderline"></div>
+      </ul>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="hire.html" onclick="closeMenu()">Employers</a>
+    <a href="candidates.html" onclick="closeMenu()">Candidates</a>
+    <a href="careers.html" onclick="closeMenu()">Live Jobs</a>
+    <a href="fm-salary-guide-2026.html" onclick="closeMenu()">FM Salary Guide 2026</a>
+    <a href="fire-security-salary-survey-2026.html" onclick="closeMenu()">Fire &amp; Security Survey 2026</a>
+    <a href="index.html#contact" onclick="closeMenu()" class="nav-cta">Get in Touch</a>
+  </div>
+
+  <!-- ── Hero ── -->
+  <div class="policy-hero">
+    <div class="policy-hero-inner">
+      <div class="policy-eyebrow">Legal</div>
+      <h1 class="policy-title">Privacy Policy</h1>
+      <p class="policy-meta">Last updated: 11 May 2026 &nbsp;·&nbsp; Finch Talent Solutions</p>
+    </div>
+  </div>
+
+  <!-- ── Body ── -->
+  <div class="policy-body">
+
+    <div class="policy-toc">
+      <div class="policy-toc-title">Contents</div>
+      <ol>
+        <li><a href="#s1">Who We Are</a></li>
+        <li><a href="#s2">What Data We Collect</a></li>
+        <li><a href="#s3">How We Use Your Data</a></li>
+        <li><a href="#s4">Legal Basis for Processing</a></li>
+        <li><a href="#s5">Who We Share Your Data With</a></li>
+        <li><a href="#s6">How Long We Keep Your Data</a></li>
+        <li><a href="#s7">Your Rights</a></li>
+        <li><a href="#s8">Cookies</a></li>
+        <li><a href="#s9">Changes to This Policy</a></li>
+        <li><a href="#s10">Contact Us</a></li>
+      </ol>
+    </div>
+
+    <div class="policy-section" id="s1">
+      <div class="policy-section-num">01</div>
+      <h2>Who We Are</h2>
+      <p>Finch Talent Solutions is a specialist recruitment consultancy focused on Facilities Management, Building Services, Fire &amp; Security, and the wider built environment. We are the data controller for all personal data processed through this website.</p>
+      <p><strong>Data Controller:</strong> Jack Finch, Finch Talent Solutions<br />
+         <strong>Email:</strong> <a href="mailto:jack@finchtalent.com">jack@finchtalent.com</a><br />
+         <strong>Phone:</strong> <a href="tel:07877991726">07877 991726</a><br />
+         <strong>Website:</strong> finchtalent.com</p>
+      <p>We are committed to protecting your personal data and processing it in accordance with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.</p>
+    </div>
+
+    <div class="policy-section" id="s2">
+      <div class="policy-section-num">02</div>
+      <h2>What Data We Collect</h2>
+      <p>We collect personal data in the following circumstances:</p>
+      <p><strong>When you submit a contact or enquiry form (employers):</strong></p>
+      <ul>
+        <li>Full name and company name</li>
+        <li>Email address and phone number</li>
+        <li>Service of interest and message content</li>
+        <li>Any documents you voluntarily attach (e.g. job briefs)</li>
+      </ul>
+      <p><strong>When you apply for a role or register your interest (candidates):</strong></p>
+      <ul>
+        <li>Full name, email address and phone number</li>
+        <li>CV and supporting documents</li>
+        <li>Cover notes and details of your experience and availability</li>
+      </ul>
+      <p><strong>When you visit the website:</strong></p>
+      <ul>
+        <li>Basic usage data through Cloudflare (e.g. IP address, browser type, pages visited). This is handled by Cloudflare under their own privacy policy and is used solely for security and performance purposes.</li>
+      </ul>
+      <div class="policy-highlight">We do not collect any special category data (such as health information or ethnicity) unless you voluntarily include it in a document you share with us.</div>
+    </div>
+
+    <div class="policy-section" id="s3">
+      <div class="policy-section-num">03</div>
+      <h2>How We Use Your Data</h2>
+      <p>We use the data we collect for the following purposes:</p>
+      <ul>
+        <li>To respond to your enquiry or application</li>
+        <li>To assess your suitability for roles we are recruiting for</li>
+        <li>To introduce you to prospective employers (candidates) or prospective candidates (clients) — always with your prior knowledge</li>
+        <li>To keep you informed of relevant roles or opportunities that match your profile</li>
+        <li>To maintain records of our business relationships and placements</li>
+        <li>To comply with our legal and regulatory obligations</li>
+      </ul>
+      <p>We will never sell your data to third parties, and we will never share your details with a client without first speaking to you and obtaining your consent.</p>
+    </div>
+
+    <div class="policy-section" id="s4">
+      <div class="policy-section-num">04</div>
+      <h2>Legal Basis for Processing</h2>
+      <p>We process your personal data on the following legal grounds under UK GDPR:</p>
+      <ul>
+        <li><strong>Legitimate interests</strong> — to operate as a recruitment business, respond to enquiries, and match candidates with suitable roles. We have carried out a legitimate interests assessment and are satisfied that our interests do not override your rights.</li>
+        <li><strong>Consent</strong> — where you have actively submitted your details and CV through our website forms, we treat this as a clear signal of consent to process your data for recruitment purposes.</li>
+        <li><strong>Contract</strong> — where processing is necessary to fulfil a recruitment agreement or placement.</li>
+        <li><strong>Legal obligation</strong> — where we are required to retain records by law.</li>
+      </ul>
+    </div>
+
+    <div class="policy-section" id="s5">
+      <div class="policy-section-num">05</div>
+      <h2>Who We Share Your Data With</h2>
+      <p>We may share your personal data with the following categories of recipients:</p>
+      <ul>
+        <li><strong>Prospective employers (clients)</strong> — only with your prior knowledge and explicit agreement</li>
+        <li><strong>Formspree Inc.</strong> — our form submission processor. Form data (including attachments) is transmitted via Formspree's servers and delivered to our inbox. Formspree processes data in accordance with their own privacy policy and is GDPR-compliant.</li>
+        <li><strong>Cloudflare Inc.</strong> — our website hosting and security provider. Cloudflare may process basic request data as part of their infrastructure services.</li>
+      </ul>
+      <p>We do not use any other third-party marketing platforms, CRM tools, or data brokers. Your data stays with us.</p>
+    </div>
+
+    <div class="policy-section" id="s6">
+      <div class="policy-section-num">06</div>
+      <h2>How Long We Keep Your Data</h2>
+      <p>We retain personal data for as long as is necessary for the purposes described above:</p>
+      <ul>
+        <li><strong>Candidate data</strong> — we will retain your CV and application data for up to 2 years from the date of submission. After this period we will securely delete it, unless you have asked us to retain it or we have placed you in a role.</li>
+        <li><strong>Client/employer data</strong> — contact and enquiry data is retained for the duration of our business relationship and for up to 3 years thereafter for legitimate business records purposes.</li>
+        <li><strong>Placement records</strong> — where a placement has been made, we may retain records for up to 6 years to comply with potential legal or contractual obligations.</li>
+      </ul>
+      <p>You can request deletion of your data at any time — see Your Rights below.</p>
+    </div>
+
+    <div class="policy-section" id="s7">
+      <div class="policy-section-num">07</div>
+      <h2>Your Rights</h2>
+      <p>Under UK GDPR, you have the following rights in relation to your personal data:</p>
+      <ul>
+        <li><strong>Right of access</strong> — you can request a copy of the personal data we hold about you</li>
+        <li><strong>Right to rectification</strong> — you can ask us to correct inaccurate or incomplete data</li>
+        <li><strong>Right to erasure</strong> — you can ask us to delete your data where there is no compelling reason for us to continue processing it</li>
+        <li><strong>Right to restriction</strong> — you can ask us to restrict how we process your data in certain circumstances</li>
+        <li><strong>Right to data portability</strong> — you can ask us to provide your data in a structured, machine-readable format</li>
+        <li><strong>Right to object</strong> — you can object to processing based on legitimate interests at any time</li>
+        <li><strong>Right to withdraw consent</strong> — where processing is based on consent, you can withdraw it at any time</li>
+      </ul>
+      <p>To exercise any of these rights, please contact us at <a href="mailto:jack@finchtalent.com">jack@finchtalent.com</a>. We will respond within one calendar month.</p>
+      <p>If you are not satisfied with how we handle your request, you have the right to lodge a complaint with the <strong>Information Commissioner's Office (ICO)</strong> at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a> or by calling 0303 123 1113.</p>
+    </div>
+
+    <div class="policy-section" id="s8">
+      <div class="policy-section-num">08</div>
+      <h2>Cookies</h2>
+      <p>This website does not use any tracking cookies, analytics cookies, or third-party advertising cookies. We do not use Google Analytics or any similar service.</p>
+      <p>Cloudflare, our hosting provider, may set a technical cookie (<code style="font-size:12px;background:var(--card);padding:2px 6px;border-radius:3px;">__cf_bm</code>) for bot management and security purposes. This is a strictly necessary cookie and does not track you for marketing or advertising purposes.</p>
+    </div>
+
+    <div class="policy-section" id="s9">
+      <div class="policy-section-num">09</div>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. The "last updated" date at the top of this page will always reflect the most recent version.</p>
+      <p>If we make significant changes that affect how we use your data, we will take reasonable steps to inform you directly where possible.</p>
+    </div>
+
+    <div class="policy-section" id="s10">
+      <div class="policy-section-num">10</div>
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy or how we handle your personal data, please get in touch:</p>
+      <p><strong>Jack Finch</strong><br />
+         Finch Talent Solutions<br />
+         <a href="mailto:jack@finchtalent.com">jack@finchtalent.com</a><br />
+         <a href="tel:07877991726">07877 991726</a></p>
+    </div>
+
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <div class="footer-logo"><img src="images/logo.png" alt="Finch Talent Solutions" /></div>
+        <p class="footer-tagline">Specialist recruitment for FM, Building Services, Fire &amp; Security, and the wider built environment. Based in the UK. Working worldwide.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com/in/finchtalent" target="_blank" rel="noopener" class="footer-social-btn" title="LinkedIn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="mailto:jack@finchtalent.com" class="footer-social-btn" title="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <ul class="footer-col-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#sectors">Sectors</a></li>
+          <li><a href="index.html#why">Why Finch</a></li>
+          <li><a href="careers.html">Live Roles</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-col-links">
+          <li><a href="index.html#services">Contingent Recruitment</a></li>
+          <li><a href="index.html#services">Retained Search</a></li>
+          <li><a href="index.html#services">Embedded Recruitment</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Get in Touch</div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-label">Email</div>
+          <div class="footer-contact-val"><a href="mailto:jack@finchtalent.com">jack@finchtalent.com</a></div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-label">Phone</div>
+          <div class="footer-contact-val"><a href="tel:07877991726">07877 991726</a></div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-label">Location</div>
+          <div class="footer-contact-val">UK Based &nbsp;·&nbsp; Worldwide</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 Finch Talent Solutions Ltd. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('hamburger').classList.toggle('open');
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+    function closeMenu() {
+      document.getElementById('hamburger').classList.remove('open');
+      document.getElementById('mobileMenu').classList.remove('open');
+    }
+    document.addEventListener('click', e => {
+      const nav  = document.querySelector('nav');
+      const menu = document.getElementById('mobileMenu');
+      if (!nav.contains(e.target) && !menu.contains(e.target)) closeMenu();
+    });
+    /* Custom cursor */
+    (function() {
+      if (window.innerWidth <= 900) return;
+      const dot = document.getElementById('cursor-dot');
+      const ring = document.getElementById('cursor-ring');
+      let dx=0,dy=0,rx=0,ry=0,vis=false;
+      document.addEventListener('mousemove', e => {
+        dx=e.clientX; dy=e.clientY;
+        dot.style.transform = `translate(${dx}px,${dy}px) translate(-50%,-50%)`;
+        if (!vis) { dot.classList.add('visible'); ring.classList.add('visible'); vis=true; }
+      }, { passive:true });
+      (function loop() {
+        rx += (dx-rx)*.1; ry += (dy-ry)*.1;
+        ring.style.transform = `translate(${rx}px,${ry}px) translate(-50%,-50%)`;
+        requestAnimationFrame(loop);
+      })();
+      document.querySelectorAll('a,button').forEach(el => {
+        el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+        el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+      });
+    })();
+
+    // Progress bar
+    window.addEventListener('scroll', () => {
+      const p = document.getElementById('progress-bar');
+      const h = document.documentElement;
+      p.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+    }, { passive:true });
+
+    // Mobile menu
+    function toggleMenu() {
+      document.getElementById('hamburger').classList.toggle('open');
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+    function closeMenu() {
+      document.getElementById('hamburger').classList.remove('open');
+      document.getElementById('mobileMenu').classList.remove('open');
+    }
+  </script>
+  <!-- Mobile sticky CTA -->
+  <div class="mobile-cta-bar">
+    <a href="index.html#contact">Get in Touch &nbsp;→</a>
+  </div>
+  <script src="chatbot.js" defer></script>
+</body>
+</html>
